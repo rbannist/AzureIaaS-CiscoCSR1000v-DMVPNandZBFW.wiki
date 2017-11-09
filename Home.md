@@ -1,13 +1,13 @@
-- [Repository](../readme.md)
-- Introduction and target audience
-- Features and solutions in-scope within this guide
-- What is DMVPN and what are its USPs?
-- The environment/topology
-- Preparing for a deployment
-- Azure deployment steps
-- Cisco CSR 1000v configuration
-- Adding Cisco CSR 1000v HA
-- Adding a new subnet to the environment
-- Introducing ExpressRoute or ExpressRoute is part of the ‘underlay’
-- What to try next?
+- [Repository](../)
+- [Introduction and target audience](/)
+- [Features and solutions in-scope within this guide](/)
+- [What is DMVPN and what are its USPs?](/)
+- [The environment/topology](/)
+- [Preparing for a deployment](/)
+- [Azure deployment steps](/)
+- [Cisco CSR 1000v configuration](/)
+- [Adding Cisco CSR 1000v HA](/)
+- [Adding a new subnet to the environment](/)
+- [Introducing ExpressRoute or ExpressRoute is part of the ‘underlay’](/)
+- [What to try next?](/)
 
