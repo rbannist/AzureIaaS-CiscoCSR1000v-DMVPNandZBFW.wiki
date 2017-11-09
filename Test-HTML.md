@@ -1,27 +1,8 @@
-<p class=MsoNormal align=center style='text-align:center'><span
-style='mso-bookmark:_Toc434248214'><span style='font-size:36.0pt;mso-bidi-font-size:
-48.0pt;font-family:"Segoe UI",sans-serif'>Cisco CSR 1000v-underpinned Network
-Security on Azure</span></span><span style='mso-bookmark:_Toc434248214'><span
-style='font-size:28.0pt;mso-bidi-font-size:48.0pt;font-family:"Segoe UI",sans-serif'><o:p></o:p></span></span></p>
+Cisco CSR 1000v-underpinned Network Security on Azure
 
-<p class=MsoNormal align=center style='text-align:center'><span
-style='mso-bookmark:_Toc434248214'><span style='font-size:28.0pt;font-family:
-"Segoe UI",sans-serif'><o:p>&nbsp;</o:p></span></span></p>
+Learner Guide
 
-<p class=MsoNormal align=center style='text-align:center'><span
-style='mso-bookmark:_Toc434248214'><span style='font-size:28.0pt;font-family:
-"Segoe UI",sans-serif'><o:p>&nbsp;</o:p></span></span></p>
-
-<span style='mso-bookmark:_Toc434248214'></span>
-
-<p class=MsoNormal align=center style='text-align:center'><span
-style='font-size:24.0pt;mso-bidi-font-size:28.0pt;font-family:"Segoe UI",sans-serif'>Learner
-Guide</span><span style='font-size:22.0pt;mso-bidi-font-size:28.0pt;font-family:
-"Segoe UI",sans-serif'>:<o:p></o:p></span></p>
-
-<p class=MsoNormal align=center style='text-align:center'><span
-style='font-size:16.0pt;mso-bidi-font-size:28.0pt;font-family:"Segoe UI",sans-serif'>Technology
-Overview<o:p></o:p></span></p>
+Technology Overview
 
 <p class=MsoNormal align=center style='text-align:center'><span
 style='font-size:16.0pt;mso-bidi-font-size:28.0pt;font-family:"Segoe UI",sans-serif'>Suggested
