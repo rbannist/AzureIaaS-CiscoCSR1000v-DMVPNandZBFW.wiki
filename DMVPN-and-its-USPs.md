@@ -1,6 +1,6 @@
 Picture 3 sites, each with a pair of Active/Active HA routers.  A small network. &nbsp; If using _normal_ IPSec site-to-site VPNs to build a full mesh of encrypted tunnels the following is needed:
 
-<ul><li>24 tunnel interfaces.<li>12 subnets.<li>24 IP addresses.<ul>
+<ul><li>24 tunnel interfaces.<li>12 subnets.<li>24 IP addresses.</ul>
 
 <br>
 
@@ -15,7 +15,7 @@ If a choice is made to build a partial mesh instead - resulting in less tunnel i
 
 
 A partial mesh results in:
-<ul>
+<ol>
 <li>Extra bandwidth utilisation/a need for extra bandwidth provision at the central, 'hub', site.
 <ul>
 <li>Higher costs if charges apply.
@@ -43,10 +43,10 @@ DMVPN combines mGRE tunneling and IPsec encryption with Next-Hop Resolution Prot
 
 | **Attribute** | **Detail** |
 | --- | --- |
-| On-demand full mesh connectivity with simple hub-and-spoke configuration |  Massively scalable.<br>Lower admin costs - A dramatic simplification of the router configurations and a massive reduction in the number of VPN configuration lines.<br>In our example it's now:<br><ul><li>6 tunnel interfaces total for 1 overlay across 3 sites with HA routers in each site.<br>All spokes in the same subnet (i.e. 4 spokes with 2 hubs = 6 IP addresses).<br>The option to overlay encryption on a tunnel or not (i.e. mGRE-only or IPSec-on-mGRE tunnel).Mix encrypted and non-encrypted using different topologies.<br>VRF-aware and routing-based failover.  |
-| Zero-touch deployment when adding remote sites | Adding new spokes to the VPN requires no changes at the hub.<br>A centralised configuration controls split-tunneling behaviour at a spoke. |
-| Reduced latency and bandwidth savings | Automatic IPsec triggering for building an IPsec tunnel - dynamic spoke-to-spoke tunnels.<br>Support for IP Multicast over tunnels. |
-| Extensive QoS support | Traffic shaping (per-spoke or per-spoke group).<br>Policing (per-spoke).<br>
-Hub-to-spoke and spoke-to-spoke policies.<br>QoS templates attached dynamically/automatically to tunnels as they come up. |
+| On-demand full mesh connectivity with simple hub-and-spoke configuration |  Massively scalable.<br><br>Lower admin costs - A dramatic simplification of the router configurations and a massive reduction in the number of VPN configuration lines.<br><br>In our example it's now:<br><ul><li>6 tunnel interfaces total for 1 overlay across 3 sites with HA routers in each site.<br><br>All spokes in the same subnet (i.e. 4 spokes with 2 hubs = 6 IP addresses).<br><br>The option to overlay encryption on a tunnel or not (i.e. mGRE-only or IPSec-on-mGRE tunnel).<br><ul><li>Mix encrypted and non-encrypted using different topologies.</ul><br><br>VRF-aware and routing-based failover. |
+| Zero-touch deployment when adding remote sites | Adding new spokes to the VPN requires no changes at the hub.<br><br>A centralised configuration controls split-tunneling behaviour at a spoke. |
+| Reduced latency and bandwidth savings | Automatic IPsec triggering for building an IPsec tunnel - dynamic spoke-to-spoke tunnels.<br><br>Support for IP Multicast over tunnels. |
+| Extensive QoS support | Traffic shaping (per-spoke or per-spoke group).<br><br>Policing (per-spoke).<br><br>
+Hub-to-spoke and spoke-to-spoke policies.<br><br>QoS templates attached dynamically/automatically to tunnels as they come up. |
 
 <br>
