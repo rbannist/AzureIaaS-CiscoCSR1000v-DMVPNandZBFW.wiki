@@ -17,6 +17,7 @@
 #### November 2017
 
 <br><br><br>
+---
 
 ## **Introduction and target audience**
 
@@ -35,6 +36,7 @@ The focus of this guide is on helping you to understand and build a DMVPN-overla
 DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco customers and it's available on Cisco routing platforms. &nbsp; In this guide we will be using the Cloud Services Router 1000v (CSR 1000v) to achieve our stated aim.  The CSR 1000v router is shipped in a virtual form factor. &nbsp; The CSR 1000v can be hosted on many private and public cloud platforms including Microsoft Azure.
 
 <br><br>
+***
 
 #### **When extending service deployment across a hybrid, multi-cloud setting, Cisco's cloud-agnostic features and solutions delivered on the CSR 1000v running the IOS-XE operating system include:**
 
@@ -105,7 +107,7 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 
 #### **Here is a table that lists Microsoft Azure and Cisco IOS-XE features/functions that are [almost] synonymous alongside each other:**
 
-| **Microsoft Azure (Fabric-wide mgmt)** | **Cisco IOS-XE (Per-hop mgmt)** |
+| **Microsoft Azure** <br>(Fabric-wide mgmt) | **Cisco IOS-XE** <br>(Per-hop mgmt) |
 | :-------- | :------ |
 | Resource Name/Computer Name | Hostname |
 | Azure Active Directory (AAD) | AAA and TACACS+ (+ ISE) |
@@ -132,7 +134,8 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 | Route = INTERNET' PAT/NAT Pool addresses | Port Address Translation (PAT) - 'overload' on Outside interface |
 | Load Balancer NAT Rule | NAT and Static Port Translation |
 
-<br><br>
+<br>
+***
 
 This document is aimed at an audience of Azure IaaS technical specialists and the Cisco elements hit a '201' level.  i.e. you will be exposed to more of the 'What?' rather than the 'How?'.
 
