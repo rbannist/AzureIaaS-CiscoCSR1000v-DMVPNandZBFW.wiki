@@ -19,17 +19,17 @@
 
 In CY16 Cisco enjoyed a ~56% share of the Ethernet Switch market, a ~42% share of the combined Enterprise and Service Provider Router markets, and ~13% of the highly fragmented [next-gen] firewall market – all number one positions.  The install-base of Cisco equipment in these areas is also signficant.
 
-When combining those numbers with the Cisco Networking Academy programme, Cisco&#39;s significant technical leadership inc. R&amp;D investment, and the large number of trained Cisco Certified engineers out there, it&#39;s fair to say that most organisations have a significant investment in Cisco technologies and solutions.
+When combining those numbers with the Cisco Networking Academy programme, Cisco&#39;s significant technical leadership inc. R&amp;D investment, and the large number of trained Cisco Certified engineers out there, it&#39;s fair to say that _most_ organisations have a significant investment in Cisco technologies and solutions.
 
-Investment spans across people, process, and technology.  It boils down to such things as open and proprietary technology adoption, adoption of Cisco&#39;s own and Cisco product-supporting software tooling, training/certifications/hiring and onboarding processes, architectural principles, and operational processes and documentation (i.e. validated and approved &#39;products&#39; and ITIL-aligned practices).
+This investment spans across people, process, and technology.  It boils down to such things as open and proprietary technology adoption, adoption of Cisco&#39;s own and Cisco product-supporting software tooling, training/certifications/hiring and onboarding processes, architectural principles, and operational processes and documentation (i.e. validated and approved &#39;products&#39; and ITIL-aligned practices).
 
-Customers with an investment in Cisco Routing, Switching, and Security solutions often wish to extend at least parts of their operational model into public cloud environments so that they don&#39;t have a model per-cloud/environment.  Also, in some cases, they are getting value from a specific Cisco technology/feature and/or they have an architectural principle/pre-validated and approved service offering that dictates that they must use a specific Cisco product/feature in all deployment environments.
+Organisations with an investment in Cisco Routing, Switching, and Security solutions often wish to extend at least parts of their operational model into public cloud environments so that they don&#39;t have a model per-cloud/environment.  Also, in some cases, they are getting value from a specific Cisco technology/feature and/or they have an architectural principle/pre-validated and approved service offering that dictates that they must use a specific Cisco product/feature in all deployment environments.
 
-One solution that they may get real value from is Dynamic Multipoint Virtual Private Network (DMVPN).
+Two solution that they may get real value from are Dynamic Multipoint Virtual Private Network (DMVPN) and Zone Based Firewall (ZBFW).
 
-The focus of this document is on helping you to understand and build a DMVPN-overlay between Azure Regions/customer-defined zones spread across Azure Regions.  The associated GitHub repository can be found here: ` [https://github.com/rbannist/AzureIaaS-CiscoCSR1000v-DMVPNandZBFW](https://github.com/rbannist/AzureIaaS-CiscoCSR1000v-DMVPNandZBFW).
+The focus of this guide is on helping you to understand and build a DMVPN-overlay between Azure Regions/customer-defined zones spread across Azure Regions.  As the service will be internet-facing, ZBFW has been incorporated into the design and implementation.
 
-DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco customers and it is available on Cisco routing platforms.  We will be using the Cloud Services Router 1000v (CSR 1000v) to achieve our learning aim.  The CSR 1000v router is in a virtual form factor.  The CSR 1000v can be hosted on many private and public cloud platforms including Microsoft Azure.
+DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco customers and it's available on Cisco routing platforms.  In this guide we will be using the Cloud Services Router 1000v (CSR 1000v) to achieve our aim.  The CSR 1000v router is in a virtual form factor.  The CSR 1000v can be hosted on many private and public cloud platforms including Microsoft Azure.
 
 
 
@@ -38,7 +38,7 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 | **Category** | **Feature(s) or Solution(s)** |
 | --- | --- |
 | Identity | Authentication, Authorization, and Accounting (AAA) + Terminal Access Controller Access-Control System Plus (TACACS+) + Identity Services Engine (ISE) |
-| Routing | Virtual Routing and Forwarding (VRF) inc. VRF-Lite/Multi-VRF 
+| Routing | Virtual Routing and Forwarding (VRF) inc. VRF-Lite/Multi-VRF
 Interior Gateway Protocols (IGP) such as Open Shortest Path First (OSPF) and Enhanced Interior Gateway Routing Protocol (EIGRP) and Intermediate System-to-Intermediate System (IS-IS) 
 Exterior Gateway Protocols (EGP) such as Border Gateway Protocol (BGP) inc. Multiprotocol BGP 
 Locator/Identity Separation Protocol (LISP) 
