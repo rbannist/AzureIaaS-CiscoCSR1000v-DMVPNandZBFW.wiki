@@ -26,7 +26,7 @@ This investment spans across people, process, and technology.  It boils down to 
 
 Organisations with an investment in Cisco Routing, Switching, and Security solutions often wish to extend at least parts of their operational model into public cloud environments so that they don&#39;t have a model per-cloud/environment.  Also, in some cases, they are getting value from a specific Cisco technology/feature and/or they have an architectural principle/pre-validated and approved service offering that dictates that they must use a specific Cisco product/feature in all deployment environments.
 
-Two solution that they may get real value from are Dynamic Multipoint Virtual Private Network (DMVPN) and Zone Based Firewall (ZBFW).
+Two solution that they may get real value from are Dynamic Multipoint Virtual Private Network (DMVPN).
 
 The focus of this guide is on helping you to understand and build a DMVPN-overlay between Azure Regions/customer-defined zones spread across Azure Regions.  As the service will be internet-facing, ZBFW has been incorporated into the design and implementation.
 
