@@ -1,4 +1,4 @@
-Picture 3 sites, each with a pair of Active/Active HA routers.  A small network. &nbsp; If using _normal_ IPSec site-to-site VPNs to build a full mesh of encrypted tunnels the following is needed:
+Picture 3 sites in your head, each with a pair of Active/Active HA routers.  A small network. &nbsp; If using _normal_ IPSec site-to-site VPNs to build a full mesh of encrypted tunnels the following is needed:
 
 <ul><li>24 tunnel interfaces.<li>12 subnets.<li>24 IP addresses.</ul>
 
@@ -12,7 +12,7 @@ If a choice is made to build a partial mesh instead - resulting in less tunnel i
 
 
 
-
+<br>
 
 A partial mesh results in:
 <ol>
@@ -25,28 +25,34 @@ A partial mesh results in:
 
 <br>
 
-DMVPN combines mGRE tunneling and IPsec encryption with Next-Hop Resolution Protocol (NHRP) routing in a manner that addresses the dilemma described above.  DMVPN makes building a IPSec VPN overlay network simple and scalable.
+***
+
+DMVPN combines mGRE tunneling and IPsec encryption with Next-Hop Resolution Protocol (NHRP) routing in a manner that addresses the dilemma described above. &nbsp; DMVPN makes building a IPSec VPN overlay network simple and scalable.
 
 <br>
 
-#### **DMVPN Components**
+### **DMVPN Components**
 
 | **Component** | **What it's for** |
 | --- | --- |
-|  mGRE tunnel interface |  This allows a single GRE interface on each router to support multiple IPsec tunnels which simplifies the size and complexity of each router's configuration.  Classic GRE tunnels are point-to-point.  mGRE allows a tunnel to have multiple destinations.  |
-|  Dynamic discovery of IPsec tunnel endpoints and crypto profiles  | This eliminates the need to configure static maps defining every pair of IPsec peers. |
-| NHRP |  This is a Client-Server protocol.  'Hub' site routers are Servers and 'Spoke' site routers are Clients.  NHRP allows spoke routers to be deployed with dynamically assigned _public IP addresses_ (these can be both RFC1918 and non-RFC1918 addresses).  Hub routers maintain an NHRP database of the public interface addresses of each spoke router.  Each spoke router registers its real address when it boots; when it needs to build direct tunnels with other spokes, it queries the NHRP database for real addresses of the destination spokes.  NHRP offers a routing optimisation scheme inside NBMA networks which is essentially what the underlying hub-and-spoke mGRE tunneling provides. |
+| mGRE tunnel interface | <br>This allows a single GRE interface on each router to support multiple IPsec tunnels which simplifies the size and complexity of each router's configuration. &nbsp; Classic GRE tunnels are point-to-point. &nbsp; mGRE allows a tunnel to have multiple destinations.<br> |
+| Dynamic discovery of IPsec tunnel endpoints and crypto profiles | <br>This eliminates the need to configure static maps defining every pair of IPsec peers.<br> |
+| NHRP | <br>This is a Client-Server protocol. &nbsp; 'Hub' site routers are Servers and 'Spoke' site routers are Clients. &nbsp; NHRP allows spoke routers to be deployed with dynamically assigned _public IP addresses_ (these can be both RFC1918 and non-RFC1918 addresses). &nbsp; Hub routers maintain an NHRP database of the public interface addresses of each spoke router. &nbsp; Each spoke router registers its real address when it boots; when it needs to build direct tunnels with other spokes, it queries the NHRP database for real addresses of the destination spokes. &nbsp; NHRP offers a routing optimisation scheme inside NBMA networks which is essentially what the underlying hub-and-spoke mGRE tunneling provides. |
 
+<br><br>
 
+***
 
 ### **DMVPN USPs**
 
 | **Attribute** | **Detail** |
 | --- | --- |
-| On-demand full mesh connectivity with simple hub-and-spoke configuration |  Massively scalable.<br><br>Lower admin costs - A dramatic simplification of the router configurations and a massive reduction in the number of VPN configuration lines.<br><br>In our example it's now:<br><ul><li>6 tunnel interfaces total for 1 overlay across 3 sites with HA routers in each site.<br><br>All spokes in the same subnet (i.e. 4 spokes with 2 hubs = 6 IP addresses).<br><br>The option to overlay encryption on a tunnel or not (i.e. mGRE-only or IPSec-on-mGRE tunnel).<br><ul><li>Mix encrypted and non-encrypted using different topologies.</ul><br><br>VRF-aware and routing-based failover. |
-| Zero-touch deployment when adding remote sites | Adding new spokes to the VPN requires no changes at the hub.<br><br>A centralised configuration controls split-tunneling behaviour at a spoke. |
-| Reduced latency and bandwidth savings | Automatic IPsec triggering for building an IPsec tunnel - dynamic spoke-to-spoke tunnels.<br><br>Support for IP Multicast over tunnels. |
-| Extensive QoS support | Traffic shaping (per-spoke or per-spoke group).<br><br>Policing (per-spoke).<br><br>
-Hub-to-spoke and spoke-to-spoke policies.<br><br>QoS templates attached dynamically/automatically to tunnels as they come up. |
+| On-demand full mesh connectivity with simple hub-and-spoke configuration | <br>Massively scalable.<br><br>Lower admin costs - a dramatic simplification of the router configurations and a massive reduction in the number of VPN configuration lines.<br><br>Taking the example above, with DMVPN, the requirement would be:<br><ul><li>6 tunnel interfaces total for 1 overlay across 3 sites with HA routers in each site.</ul><br><br>All spokes in the same subnet (i.e. 4 spokes with 2 hubs = 6 IP addresses).<br><br>The option to overlay encryption on a tunnel or not (i.e. mGRE-only or IPSec-on-mGRE tunnel).<br><ul><li>Mix encrypted and non-encrypted using different topologies.</ul><br><br>VRF-aware and routing-based failover.<br> |
+| Zero-touch deployment when adding remote sites | <br>Adding new spokes to the VPN requires no changes at the hub.<br><br>A centralised configuration controls split-tunneling behaviour at a spoke.<br> |
+| Reduced latency and bandwidth savings | <br>Automatic IPsec triggering for building an IPsec tunnel - dynamic spoke-to-spoke tunnels.<br><br>Support for IP Multicast over tunnels.<br> |
+| Extensive QoS support | <br>Traffic shaping (per-spoke or per-spoke group).<br><br>Policing (per-spoke).<br><br>
+Hub-to-spoke and spoke-to-spoke policies.<br><br>QoS templates attached dynamically/automatically to tunnels as they come up.<br> |
+
+***
 
 <br>
