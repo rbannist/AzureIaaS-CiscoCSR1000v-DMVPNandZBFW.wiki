@@ -1,14 +1,3 @@
-<body lang=EN-GB link="#0563C1" vlink="#954F72" style='tab-interval:36.0pt'>
-
-<div class=WordSection1>
-
-<p class=MsoNormal align=center style='text-align:center'><a
-name="_Toc434248214"><span style='font-size:48.0pt;font-family:"Segoe UI",sans-serif'><o:p>&nbsp;</o:p></span></a></p>
-
-<p class=MsoNormal align=center style='text-align:center'><span
-style='mso-bookmark:_Toc434248214'><span style='font-size:48.0pt;font-family:
-"Segoe UI",sans-serif'><o:p>&nbsp;</o:p></span></span></p>
-
 <p class=MsoNormal align=center style='text-align:center'><span
 style='mso-bookmark:_Toc434248214'><span style='font-size:36.0pt;mso-bidi-font-size:
 48.0pt;font-family:"Segoe UI",sans-serif'>Cisco CSR 1000v-underpinned Network
