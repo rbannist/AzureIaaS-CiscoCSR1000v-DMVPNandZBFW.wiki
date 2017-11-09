@@ -42,12 +42,13 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 
 | **Category**                                          | **Feature(s) or Solution(s)**                                           |
 |-------------------------------------------------------|-------------------------------------------------------------------------|
-| Identity                                              | Authentication, Authorization, and Accounting (AAA) + Terminal Access Controller Access-Control System Plus (TACACS+) + The items above are coupled with Identity Services Engine (ISE)  |
+| Identity                                              | Authentication, Authorization, and Accounting (AAA) + Terminal Access Controller Access-Control System Plus (TACACS+) + Identity Services Engine (ISE)  |
 | Routing                                               | Virtual Routing and Forwarding (VRF) inc. VRF-Lite/Multi-VRF            |
 |                                                       | Interior Gateway Protocols (IGP) (public cloud = over tunnels) --> Open Shortest Path First (OSPF) + Enhanced Interior Gateway Routing Protocol (EIGRP) + Intermediate System-to-Intermediate System (IS-IS)                   |
 |                                                       | Exterior Gateway Protocols (EGP) --> Border Gateway Protocol (BGP) inc. Multiprotocol BGP                 |
 |                                                       | Locator/Identity Separation Protocol (LISP)                             |
 |                                                       | Overlay Transport Virtualization (OTV)                                  |
+|                                                       |                                       |
 | Tunneling and Virtual Private Networks                | Dynamic Multipoint Virtual Private Network (DMVPN)                      |
 |                                                       | FlexVPN                                                                 |
 |                                                       | Easy VPN                                                                |
@@ -55,7 +56,7 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 |                                                       | Virtual eXtensible Local Area Network (VXLAN)                           |
 |                                                       | \[Multipoint\] Generic Routing Encapsulation (GRE/mGRE)                 |
 |                                                       | Layer 2 Tunneling Protocol Version 3 (L2TPv3)                           |
-|                                                       | Ethernet Virtual Connection (EVC)                                       |
+|                                                       | Ethernet Virtual Connection (EVC)                                       |                                                       |                                                  |
 | Tag/Label Switching                                   | Multiprotocol Label Switching (MPLS) --> MPLS Virtual Private Networking (MPLS VPN) + MPLS Traffic Engineering (MPLS TE) + MPLS Quality of Service (MPLS QoS) + Ethernet over MPLS (EoMPLS) + Virtual Private LAN Service (VPLS)                                   |
 | Packet Inspection                                     | Network-Based Application Recognition Version 2 (NBAR2)                 |
 |                                                       | Application Visibility and Control (AVC)                                |
