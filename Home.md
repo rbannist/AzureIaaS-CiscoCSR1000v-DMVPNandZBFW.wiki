@@ -1,4 +1,4 @@
-- [Repository](../../readme.md)
+- [Repository](../readme.md)
 - Introduction and target audience
 - Features and solutions in-scope within this guide
 - What is DMVPN and what are its USPs?
