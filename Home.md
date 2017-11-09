@@ -1,3 +1,11 @@
+Cisco CSR1000v-underpinned Network Security on Microsoft Azure
+
+<br>
+
+![](AzureIaaS-CiscoCSR1000v-DMVPNandZBFW/Images/Diagram-GIF.gif)
+
+<br>
+
 - [Repository](../)
 - [Introduction and target audience](../wiki/Introduction-and-target-audience)
 - [Features and solutions in-scope within this guide](../wiki/Items-in-scope)
@@ -10,4 +18,3 @@
 - [Adding a new subnet to the environment](../wiki/New-subnet)
 - [Introducing ExpressRoute or ExpressRoute is part of the ‘underlay’](/wiki/ExpressRoute)
 - [What to try next?](../wiki/What-next)
-
