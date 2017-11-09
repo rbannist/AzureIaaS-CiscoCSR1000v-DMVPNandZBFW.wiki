@@ -43,6 +43,7 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 | **Category**                                          | **Feature(s) or Solution(s)**                                           |
 |-------------------------------------------------------|-------------------------------------------------------------------------|
 | Identity                                              | Authentication, Authorization, and Accounting (AAA) + Terminal Access Controller Access-Control System Plus (TACACS+) + Identity Services Engine (ISE)  |
+|                                                       |                                       |
 | Routing                                               | Virtual Routing and Forwarding (VRF) inc. VRF-Lite/Multi-VRF            |
 |                                                       | Interior Gateway Protocols (IGP) (public cloud = over tunnels) --> Open Shortest Path First (OSPF) + Enhanced Interior Gateway Routing Protocol (EIGRP) + Intermediate System-to-Intermediate System (IS-IS)                   |
 |                                                       | Exterior Gateway Protocols (EGP) --> Border Gateway Protocol (BGP) inc. Multiprotocol BGP                 |
@@ -85,7 +86,7 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 |                                                       | NETCONF                                                                 |
 |                                                       | Embedded Event Manager (EEM)                                            |
 |                                                       | Network Function Virtualization (NFV)                                   |
-|                                                       | Smart Call Home                                                         | |....................|....................|
+|                                                       | Smart Call Home                                                         |
 
 <br>
 
