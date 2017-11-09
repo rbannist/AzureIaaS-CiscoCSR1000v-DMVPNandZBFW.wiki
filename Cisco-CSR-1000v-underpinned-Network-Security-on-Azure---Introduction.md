@@ -108,7 +108,7 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 #### **A table that lists Microsoft Azure and Cisco IOS-XE features and functions alongside each other that are [almost] synonymous:**
 
 | **Microsoft Azure (Fabric-wide mgmt)** | **Cisco IOS-XE (Per-hop mgmt)** |
-| :-: | :-: |
+| :-- | :-- |
 | Resource Name/Computer Name | Hostname |
 | Azure Active Directory (AAD) | AAA and TACACS+ (+ ISE) |
 | Network Interface (NIC) | Interface |
