@@ -20,9 +20,9 @@
 
 ## **Introduction and target audience**
 
-In CY16 Cisco enjoyed a ~56% share of the Ethernet Switch market, a ~42% share of the combined Enterprise and Service Provider Router markets, and ~13% of the highly fragmented [next-gen] firewall market – all number one positions.  The install-base of Cisco equipment in these domains is also signficant.
+In CY16, Cisco products filled a ~56% share of the Ethernet Switch market, a ~42% share of the combined Enterprise and Service Provider Router markets, and ~13% of the highly fragmented [next-gen] firewall market.  All were number one positions in the market.  The install-base of Cisco equipment in these domains is also signficant.
 
-When combining those numbers with the Cisco Networking Academy programme, Cisco&#39;s significant technical leadership inc. R&amp;D investment, and the large number of trained Cisco Certified engineers out there, it&#39;s fair to say that _most_ organisations have a significant investment in Cisco technologies and solutions.
+When combining those numbers with the Cisco Networking Academy programme, Cisco's significant technical leadership inc. R&amp;D investment, and the large number of trained Cisco Certified engineers out there, it&#39;s fair to say that _most_ organisations have a significant investment in Cisco technologies and solutions.
 
 This investment spans across people, process, and technology.  It boils down to such things as open and proprietary technology adoption, adoption of Cisco&#39;s own and Cisco product-supporting software tooling, training/certifications/hiring and onboarding processes, architectural principles, and operational processes and documentation (i.e. validated and approved &#39;products&#39; and ITIL-aligned practices).
 
