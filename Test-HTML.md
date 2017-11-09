@@ -38,37 +38,33 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 | **Category** | **Feature(s) or Solution(s)** |
 | --- | --- |
 | Identity | Authentication, Authorization, and Accounting (AAA) + Terminal Access Controller Access-Control System Plus (TACACS+) + Identity Services Engine (ISE) |
-| Routing | Virtual Routing and Forwarding (VRF) inc. VRF-Lite/Multi-VRF |
-| Interior Gateway Protocols (IGP) such as Open Shortest Path First (OSPF) and Enhanced Interior Gateway Routing Protocol (EIGRP) and Intermediate System-to-Intermediate System (IS-IS) |
-| Exterior Gateway Protocols (EGP) such as Border Gateway Protocol (BGP) inc. Multiprotocol BGP |
-| Locator/Identity Separation Protocol (LISP) |
-| Overlay Transport Virtualization (OTV) |
-| Tunneling and Virtual Private Networks | Dynamic Multipoint Virtual Private Network (DMVPN) |
-| FlexVPN |
-| Easy VPN |
-| Group Encrypted Transport VPN(GETVPN) |
-| Virtual eXtensible Local Area Network (VXLAN) |
-| [Multipoint] Generic Routing Encapsulation (GRE/mGRE) |
-| Layer 2 Tunneling Protocol Version 3 (L2TPv3) |
-| Ethernet Virtual Connection (EVC) |
-| Tag/Label Switching | Multiprotocol Label Switching (MPLS)
+| Routing | Virtual Routing and Forwarding (VRF) inc. VRF-Lite/Multi-VRF 
+Interior Gateway Protocols (IGP) such as Open Shortest Path First (OSPF) and Enhanced Interior Gateway Routing Protocol (EIGRP) and Intermediate System-to-Intermediate System (IS-IS) 
+Exterior Gateway Protocols (EGP) such as Border Gateway Protocol (BGP) inc. Multiprotocol BGP 
+Locator/Identity Separation Protocol (LISP) 
+Overlay Transport Virtualization (OTV) | Tunneling and Virtual Private Networks | Dynamic Multipoint Virtual Private Network (DMVPN)
+ FlexVPN
+ Easy VPN
+ Group Encrypted Transport VPN(GETVPN)
+ Virtual eXtensible Local Area Network (VXLAN) 
+[Multipoint] Generic Routing Encapsulation (GRE/mGRE)
+Layer 2 Tunneling Protocol Version 3 (L2TPv3) 
+Ethernet Virtual Connection (EVC) | Tag/Label Switching | Multiprotocol Label Switching (MPLS)
 - MPLS Virtual Private Networking (MPLS VPN)
 - MPLS Traffic Engineering (MPLS TE)
 - MPLS Quality of Service (MPLS QoS)
 - Ethernet over MPLS (EoMPLS)
-- Virtual Private LAN Service (VPLS)
- |
-| Packet Inspection | Network-Based Application Recognition Version 2 (NBAR2) |
-| Application Visibility and Control (AVC) |
-| Packet Filtering and Context-based Firewall/Filtering | Access Control List (ACL) |
-| Zone-based Firewall (ZBFW) |
-| TrustSec
+- Virtual Private LAN Service (VPLS) |
+| Packet Inspection | Network-Based Application Recognition Version 2 (NBAR2)
+ Application Visibility and Control (AVC)
+| Packet Filtering and Context-based Firewall/Filtering | Access Control List (ACL)
+ Zone-based Firewall (ZBFW)
+ TrustSec
 - Security Group Tag (SGT)
 - Security Group ACL (SGACL)
 - SGT Exchange Protocol (SXP)
- |
-| Multicast (public cloud = tunneled) | Internet Group Management Protocol (IGMP) |
-| Protocol Independent Multicast (PIM) |
+| Multicast (public cloud = tunneled) | Internet Group Management Protocol (IGMP)
+ Protocol Independent Multicast (PIM)
 | Traffic Redirection | Policy Based Routing (PBR) |
 | Web Cache Communication Protocol (WCCP) |
 | AppNav |
