@@ -1,15 +1,14 @@
 ## Cisco CSR1000v-underpinned Network Security on Microsoft Azure
 
-***
-
 <br>
 
 ![](https://github.com/rbannist/AzureIaaS-CiscoCSR1000v-DMVPNandZBFW/raw/master/Images/Diagram-GIF.gif)
 
 <br>
+
 ***
 
-### Table of contents:
+### Sections:
 - [Repository](../)
 - [Introduction and target audience](../wiki/Introduction-and-target-audience)
 - [Features and solutions in-scope within this guide](../wiki/Items-in-scope)
