@@ -56,23 +56,29 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 |                                                       | Virtual eXtensible Local Area Network (VXLAN)                           |
 |                                                       | \[Multipoint\] Generic Routing Encapsulation (GRE/mGRE)                 |
 |                                                       | Layer 2 Tunneling Protocol Version 3 (L2TPv3)                           |
-|                                                       | Ethernet Virtual Connection (EVC)                                       |                                                       |                                                  |
+|                                                       | Ethernet Virtual Connection (EVC)                                       |
+|                                                       |                                       |
 | Tag/Label Switching                                   | Multiprotocol Label Switching (MPLS) --> MPLS Virtual Private Networking (MPLS VPN) + MPLS Traffic Engineering (MPLS TE) + MPLS Quality of Service (MPLS QoS) + Ethernet over MPLS (EoMPLS) + Virtual Private LAN Service (VPLS)                                   |
 | Packet Inspection                                     | Network-Based Application Recognition Version 2 (NBAR2)                 |
 |                                                       | Application Visibility and Control (AVC)                                |
+|                                                       |                                       |
 | Packet Filtering and Context-based Firewall/Filtering | Access Control List (ACL)                                               |
 |                                                       | Zone-based Firewall (ZBFW)                                              |
 |                                                       | TrustSec + Security Group Tag (SGT) + Security Group ACL (SGACL) + SGT Exchange Protocol (SXP)                                          |
+|                                                       |                                       |
 | Multicast (public cloud = tunneled)                   | Internet Group Management Protocol (IGMP)                               |
 |                                                       | Protocol Independent Multicast (PIM)                                    |
+|                                                       |                                       |
 | Traffic Redirection                                   | Policy Based Routing (PBR)                                              |
 |                                                       | Web Cache Communication Protocol (WCCP)                                 |
 |                                                       | AppNav                                                                  |
+|                                                       |                                       |
 | Performance Monitoring and Control                    | \[Hierarchical\] Modular Quality of Service (QoS)                       |
 |                                                       | Simple Network Management Protocol (SNMP)                               |
 |                                                       | Syslog                                                                  |
 |                                                       | \[Flexible\] NetFlow                                                    |
 |                                                       | Internet Protocol Service Level Agreement (IPSLA)                       |
+|                                                       |                                       |
 | Other                                                 | Network Address Translation (NAT)                                       |
 |                                                       | Bidirectional Forwarding Detection (BFD)                                |
 |                                                       | Domain Name System (DNS)                                                |
