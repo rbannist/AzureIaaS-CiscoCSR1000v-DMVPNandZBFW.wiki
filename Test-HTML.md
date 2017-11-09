@@ -1,6 +1,6 @@
 # Cisco CSR 1000v-underpinned Network Security on Azure
 
-
+<br><br>
 
 ## Learner Guide:
 
@@ -10,14 +10,15 @@
 
 - ### Deployment Instructions and Repository
 
+<br><br>
 
 #### November 2017
 
-
+<br><br><br>
 
 ## **Introduction and target audience**
 
-In CY16 Cisco enjoyed a ~56% share of the Ethernet Switch market, a ~42% share of the combined Enterprise and Service Provider Router markets, and ~13% of the highly fragmented [next-gen] firewall market – all number one positions.  The install-base of Cisco equipment in these areas is also signficant.
+In CY16 Cisco enjoyed a ~56% share of the Ethernet Switch market, a ~42% share of the combined Enterprise and Service Provider Router markets, and ~13% of the highly fragmented [next-gen] firewall market – all number one positions.  The install-base of Cisco equipment in these domains is also signficant.
 
 When combining those numbers with the Cisco Networking Academy programme, Cisco&#39;s significant technical leadership inc. R&amp;D investment, and the large number of trained Cisco Certified engineers out there, it&#39;s fair to say that _most_ organisations have a significant investment in Cisco technologies and solutions.
 
