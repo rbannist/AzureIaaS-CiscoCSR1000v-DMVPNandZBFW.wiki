@@ -50,8 +50,7 @@ DMVPN combines mGRE tunneling and IPsec encryption with Next-Hop Resolution Prot
 | On-demand full mesh connectivity with simple hub-and-spoke configuration | <br>Massively scalable.<br><br>Lower admin costs - a dramatic simplification of the router configurations and a massive reduction in the number of VPN configuration lines.<br><br>Taking the example above, with DMVPN, the requirement would be:<br><ul><li>6 tunnel interfaces total for 1 overlay across 3 sites with HA routers in each site.</ul><br><br>All spokes in the same subnet (i.e. 4 spokes with 2 hubs = 6 IP addresses).<br><br>The option to overlay encryption on a tunnel or not (i.e. mGRE-only or IPSec-on-mGRE tunnel).<br><ul><li>Mix encrypted and non-encrypted using different topologies.</ul><br><br>VRF-aware and routing-based failover.<br> |
 | Zero-touch deployment when adding remote sites | <br>Adding new spokes to the VPN requires no changes at the hub.<br><br>A centralised configuration controls split-tunneling behaviour at a spoke.<br> |
 | Reduced latency and bandwidth savings | <br>Automatic IPsec triggering for building an IPsec tunnel - dynamic spoke-to-spoke tunnels.<br><br>Support for IP Multicast over tunnels.<br> |
-| Extensive QoS support | <br>Traffic shaping (per-spoke or per-spoke group).<br><br>Policing (per-spoke).<br><br>
-Hub-to-spoke and spoke-to-spoke policies.<br><br>QoS templates attached dynamically/automatically to tunnels as they come up.<br> |
+| Extensive QoS support | <br>Traffic shaping (per-spoke or per-spoke group).<br><br>Policing (per-spoke).<br><br>Hub-to-spoke and spoke-to-spoke policies.<br><br>QoS templates attached dynamically/automatically to tunnels as they come up.<br> |
 
 ***
 
