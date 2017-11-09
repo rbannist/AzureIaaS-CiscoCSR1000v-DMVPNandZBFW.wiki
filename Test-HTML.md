@@ -1,7 +1,6 @@
-<center># Cisco CSR 1000v-underpinned Network Security on Azure</center>
+Cisco CSR 1000v-underpinned Network Security on Azure
 
-
-<p class=MsoNormal align=center style='text-align:center'><b>Learner Guide</b></p>
+<p class=MsoNormal align=center style='text-align:center' font-size: 200%><b>Learner Guide</b></p>
 ## Technology Overview
 ## Suggested Deployment Framework
 
