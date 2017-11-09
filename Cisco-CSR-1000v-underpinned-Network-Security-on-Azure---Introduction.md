@@ -18,6 +18,7 @@
 
 <br><br>
 ---
+
 <br>
 
 ## **Introduction and target audience**
@@ -38,6 +39,7 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 
 <br>
 ***
+
 <br>
 
 #### **When extending service deployment across a hybrid, multi-cloud setting, Cisco's cloud-agnostic features and solutions delivered on the CSR 1000v running the IOS-XE operating system include:**
@@ -105,7 +107,6 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 |                                                       | Smart Call Home                                                   |
 
 <br>
-___
 
 #### **Here is a table that lists Microsoft Azure and Cisco IOS-XE features/functions that are [almost] synonymous alongside each other:**
 
@@ -138,6 +139,7 @@ ___
 
 <br>
 ***
+
 <br>
 
 This document is aimed at an audience of Azure IaaS technical specialists and the Cisco elements hit a '201' level.  i.e. you will be exposed to more of the 'What?' rather than the 'How?'.
