@@ -2,7 +2,7 @@ Cisco CSR1000v-underpinned Network Security on Microsoft Azure
 
 <br>
 
-![](AzureIaaS-CiscoCSR1000v-DMVPNandZBFW/Images/Diagram-GIF.gif)
+![](../Images/Diagram-GIF.gif)
 
 <br>
 
