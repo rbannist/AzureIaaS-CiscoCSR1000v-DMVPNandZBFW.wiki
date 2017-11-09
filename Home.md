@@ -12,7 +12,7 @@
 - [Repository](../)
 - [Introduction and target audience](../wiki/Introduction-and-target-audience)
 - [Features and solutions in-scope within this guide](../wiki/Items-in-scope)
-- [What is DMVPN and what are its USPs?](../wiki/DMVPN-USPs)
+- [What is DMVPN and what are its USPs?](../wiki/DMVPN-and-its-USPs)
 - [The environment/topology](../wiki/The-environment)
 - [Preparing for a deployment](../wiki/Preparation)
 - [Azure deployment steps](../wiki/Azure-deployment)
