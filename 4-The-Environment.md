@@ -1,14 +1,14 @@
-#The environment/topology that this guide centres on
+# The environment/topology that this guide centres on
 
 <br>
 
-##A high-level view of what this guide helps you build:
+## A high-level view of what this guide helps you build:
 
 ![](../raw/master/Images/Diagram-HighLevel.jpg)
 
 <br><br>
 
-##A view of a single stage's resources in a single site from an Azure perspective:
+## A view of a single stage's resources in a single site from an Azure perspective:
 
 ![](../raw/master/Images/Diagram-1Site1Stage.jpg)
 
