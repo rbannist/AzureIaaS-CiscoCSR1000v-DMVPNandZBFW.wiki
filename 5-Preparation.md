@@ -50,7 +50,7 @@
 
 
 - Storage Accounts - Disks.
-  - Naming Standard = <orgprefix><regioncode><service><stage>-sdisk-rg<ID>
+  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdisk-rg&lt;ID&gt;
 
 | Service/App Zone | Azure Region ('Site') | RG Name Examples |
 | --- | --- | --- |
@@ -62,7 +62,7 @@
 |   | East US | rb-eus-aaa-prod-sdisk-rg01 |
 
 - Storage Accounts – Diagnostics.
-  - Naming Standard = <orgprefix><regioncode><service><stage>-sdiag-rg<ID>
+  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdiag-rg&lt;ID&gt;
 
 | Service/App Zone | Azure Region ('Site') | RG Name Examples |
 | --- | --- | --- |
