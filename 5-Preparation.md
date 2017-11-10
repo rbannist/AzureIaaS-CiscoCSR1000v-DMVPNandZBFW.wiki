@@ -48,7 +48,7 @@
 
 <br>
 
-- Storage Accounts - Disks.
+- **Storage Accounts - Disks.**
   - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdisk-rg&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | RG Name Examples |
@@ -65,7 +65,7 @@
 
 <br>
 
-- Storage Accounts – Diagnostics.
+- **Storage Accounts – Diagnostics.**
   - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdiag-rg&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | RG Name Examples |
@@ -84,8 +84,8 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 
 <br>
 
-- Public IPs – CSR 1000v Management.
-  - Naming Standard = **&lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-pipm-rg&lt;id&gt;**
+- **Public IPs – CSR 1000v Management.**
+  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-pipm-rg&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | RG Name Examples |
 | --- | --- | --- |
@@ -98,5 +98,56 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 |     | West Europe | rb-we-aaa-prod-pipm-rg01 |
 |     | South East Asia | rb-sea-aaa-prod-pipm-rg01 |
 |     | East US | rb-eus-aaa-prod-pipm-rg01 |
+
+<br>
+
+- **Public IPs – CSR 1000v 'Outside' Interfaces (optional).**
+  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-pipd-rg&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | RG Name Examples |
+| --- | --- | --- |
+| AAA - Dev and QA |    |     |
+|     | West Europe | rb-we-aaa-dqa-pipd-rg01 |
+|     | South East Asia | rb-sea-aaa-dqa-pipd-rg01 |
+|     | East US | rb-eus-aaa-dqa-pipd-rg01 |
+|     |     |     |
+| AAA - Prod |     |     |
+|     | West Europe | rb-we-aaa-prod-pipd-rg01 |
+|     | South East Asia | rb-sea-aaa-prod-pipd-rg01 |
+|     | East US | rb-eus-aaa-prod-pipd-rg01 |
+
+<br>
+
+- Connectivity Test VMs and all associated Resources such as Storage Accounts and NICs (optional).
+  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-tstvm-rg&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | RG Name Examples |
+| --- | --- | --- |
+| AAA - Dev and QA |     |     |
+|     | West Europe | rb-we-aaa-dqa-tstvm-rg01 |
+|     | South East Asia | rb-sea-aaa-dqa-tstvm-rg01 |
+|     | East US | rb-eus-aaa-dqa-tstvm-rg01 |
+|     |     |     |
+| AAA - Prod |     |     |
+|     | West Europe | rb-we-aaa-prod-tstvm-rg01 |
+|     | South East Asia | rb-sea-aaa-prod-tstvm-rg01 |
+|     | East US | rb-eus-aaa-prod-tstvm-rg01 |
+
+<br>
+
+- CSR 1000v associated Resources - common and static.
+  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrcr-rg&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | RG Name Examples |
+| --- | --- | --- |
+| AAA - Dev and QA |    |     |
+|     | West Europe | rb-we-aaa-dqa-csrcr-rg01 |
+|     | South East Asia | rb-sea-aaa-dqa-csrcr-rg01 |
+|     | East US | rb-eus-aaa-dqa-csrcr-rg01 |
+|     |     |     |
+| AAA - Prod |     |     |
+|     | West Europe | rb-we-aaa-prod-csrcr-rg01 |
+|     | South East Asia | rb-sea-aaa-prod-csrcr-rg01 |
+|     | East US | rb-eus-aaa-prod-csrcr-rg01 |
 
 <br>
