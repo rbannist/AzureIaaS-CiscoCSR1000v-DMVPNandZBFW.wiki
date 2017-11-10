@@ -38,3 +38,11 @@
 </ol>
 
 <br>
+
+#### Summary:
+![](../raw/master/Images/Summary-ResourceGroups.jpg)
+
+<br>
+
+### An example RG naming scheme for separate Dev+QA and Prod network/VPN overlays across 3 Azure Regions for a fictional application/service called ‘AAA’:
+
