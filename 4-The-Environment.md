@@ -15,8 +15,8 @@
 <br>
 
 Each of the subnets has a User Defined Route (UDR) table attached.  Here are the routes that will be added:
-| *Attached Subnet* | Routes |
-|---|---|
+| **Attached Subnet** | **Routes** |
+| --- | --- |
 | Management |   |
 |   | none |
 |   |   |
