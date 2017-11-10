@@ -4,21 +4,24 @@ Take 3 sites, each with a pair of Active/Active HA routers. &nbsp; A small netwo
 
 <br>
 
-##### Full mesh:
+#### Full mesh:
 ![](../raw/master/Images/Diagram-Mesh-1.jpg)
 
+<br>
 
-##### Full mesh - _Site 2 to Site 3_ traffic flow:
+#### Full mesh - _Site 2 to Site 3_ traffic flow:
 ![](../raw/master/Images/Diagram-Mesh-2.jpg)
 
 <br>
 
 If a choice is made to build a partial mesh instead - resulting in less tunnel interfaces and therefore less subnets and IP addresses - then hair-pinning of traffic, via a _central site_ in cases when sites with IP flows between them don't have direct site-to-site VPNs, must be accepted.
 
-##### Partial mesh:
+#### Partial mesh:
 ![](../raw/master/Images/Diagram-Mesh-3.jpg)
 
-##### Partial mesh - _Site 2 to Site 3_ traffic flow:
+<br>
+
+#### Partial mesh - _Site 2 to Site 3_ traffic flow:
 ![](../raw/master/Images/Diagram-Mesh-4.jpg)
 
 <br>
