@@ -4,6 +4,8 @@ Picture 3 sites in your head, each with a pair of Active/Active HA routers. &nbs
 
 <br>
 
+![](../raw/master/Images/Diagram-Mesh-1.jpg)
+
 If a choice is made to build a partial mesh instead - resulting in less tunnel interfaces and therefore less subnets and IP addresses - then hair-pinning of traffic, via a _central site_ in cases when sites with IP flows between them don't have direct site-to-site VPNs, must be accepted.
 
 <br><br>
