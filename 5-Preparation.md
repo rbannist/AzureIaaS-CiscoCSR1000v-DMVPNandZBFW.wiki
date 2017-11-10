@@ -163,12 +163,12 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 |   |   | B | rb-we-aaa-dqa-csrvm-rg102 <br> --> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
 |   |   |   |   |
 |   | South East Asia |   |   |
-|   |   | A | rb-sea-aaa-dqa-csrvm-rg101 <br> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
-|   |   | B | rb-sea-aaa-dqa-csrvm-rg102 <br> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
+|   |   | A | rb-sea-aaa-dqa-csrvm-rg101 <br> --> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
+|   |   | B | rb-sea-aaa-dqa-csrvm-rg102 <br> --> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
 |   |   |   |   |
 |   | East US |   |   |
-|   |   | A | rb-eus-aaa-dqa-csrvm-rg101 <br> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
-|   |   | B | rb-eus-aaa-dqa-csrvm-rg102 <br> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
+|   |   | A | rb-eus-aaa-dqa-csrvm-rg101 <br> --> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
+|   |   | B | rb-eus-aaa-dqa-csrvm-rg102 <br> --> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
 |   |   |   |   |
 |   |   |   |   |
 | AAA - Prod |   |   |   |
@@ -177,12 +177,12 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 |   |   | B | rb-we-aaa-prod-csrvm-rg102 <br> --> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
 |   |   |   |   |
 |   | South East Asia |   |   |
-|   |   | A | rb-sea-aaa-prod-csrvm-rg101 <br> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
-|   |   | B | rb-sea-aaa-prod-csrvm-rg102 <br> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
+|   |   | A | rb-sea-aaa-prod-csrvm-rg101 <br> --> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
+|   |   | B | rb-sea-aaa-prod-csrvm-rg102 <br> --> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
 |   |   |   |   |
 |   | East US |   |   |
-|   |   | A | rb-eus-aaa-prod-csrvm-rg101 <br> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
-|   |   | B | rb-eus-aaa-prod-csrvm-rg102 <br> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
+|   |   | A | rb-eus-aaa-prod-csrvm-rg101 <br> --> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
+|   |   | B | rb-eus-aaa-prod-csrvm-rg102 <br> --> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
 
 <br>
 
@@ -193,28 +193,23 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 - **CSR 1000v VMs (templates in this repo).**
   - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;id&gt;
 
-| Service/App Zone | Azure Region ('Site') | CSR 1000v HA Node | RG Name Examples |
-| --- | --- | --- | --- |
-| AAA - Dev and QA |   |   |   |
-|   | West Europe |   |   |
-|   |   | A | rb-we-aaa-dqa-csrvm-rg01 |
-|   |   |   |   |
-|   | South East Asia |   |   |
-|   |   | A | rb-sea-aaa-dqa-csrvm-rg01 |
-|   |   |   |   |
-|   | East US |   |   |
-|   |   | A | rb-eus-aaa-dqa-csrvm-rg01 |
-|   |   |   |   |
-|   |   |   |   |
-| AAA - Prod |   |   |   |
-|   | West Europe |   |   |
+| Service/App Zone | Azure Region ('Site') | RG Name Examples |
+| --- | --- | --- |
+| AAA - Dev and QA |   |   |
+|   | West Europe | rb-we-aaa-dqa-csrvm-rg01 |
+|   |   |   |
+|   | South East Asia | rb-sea-aaa-dqa-csrvm-rg01 |
+|   |   |   |
+|   | East US | rb-eus-aaa-dqa-csrvm-rg01 |
+|   |   |   |
+|   |   |   |
+| AAA - Prod |   |   |
+|   | West Europe | rb-we-aaa-prod-csrvm-rg01 |
 |   |   | A | rb-we-aaa-prod-csrvm-rg01 |
-|   |   |   |   |
-|   | South East Asia |   |   |
-|   |   | A | rb-sea-aaa-prod-csrvm-rg01 |
-|   |   |   |   |
-|   | East US |   |   |
-|   |   | A | rb-eus-aaa-prod-csrvm-rg01 |
+|   |   |   |
+|   | South East Asia | rb-sea-aaa-prod-csrvm-rg01 |
+|   |   |   |
+|   | East US | rb-eus-aaa-prod-csrvm-rg01 |
 
 <br>
 
