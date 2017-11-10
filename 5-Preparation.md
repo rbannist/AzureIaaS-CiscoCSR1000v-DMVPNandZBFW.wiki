@@ -197,18 +197,12 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 | --- | --- | --- |
 | AAA - Dev and QA |   |   |
 |   | West Europe | rb-we-aaa-dqa-csrvm-rg01 |
-|   |   |   |
 |   | South East Asia | rb-sea-aaa-dqa-csrvm-rg01 |
-|   |   |   |
 |   | East US | rb-eus-aaa-dqa-csrvm-rg01 |
-|   |   |   |
 |   |   |   |
 | AAA - Prod |   |   |
 |   | West Europe | rb-we-aaa-prod-csrvm-rg01 |
-|   |   | A | rb-we-aaa-prod-csrvm-rg01 |
-|   |   |   |
 |   | South East Asia | rb-sea-aaa-prod-csrvm-rg01 |
-|   |   |   |
 |   | East US | rb-eus-aaa-prod-csrvm-rg01 |
 
 <br>
