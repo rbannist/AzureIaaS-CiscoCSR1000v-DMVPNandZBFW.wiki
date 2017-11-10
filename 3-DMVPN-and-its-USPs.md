@@ -1,18 +1,25 @@
-Picture 3 sites in your head, each with a pair of Active/Active HA routers. &nbsp; A small network. &nbsp; If using _normal_ IPSec site-to-site VPNs to build a full mesh of encrypted tunnels the following is needed:
+Take 3 sites, each with a pair of Active/Active HA routers. &nbsp; A small network. &nbsp; When using _normal_ IPSec site-to-site VPNs to build a full mesh of encrypted tunnels the following is needed:
 
 <ul><li>24 tunnel interfaces.<li>12 subnets.<li>24 IP addresses.</ul>
 
 <br>
 
+##### Full mesh:
 ![](../raw/master/Images/Diagram-Mesh-1.jpg)
+
+
+##### Full mesh - _Site 2 to Site 3_ traffic flow:
+![](../raw/master/Images/Diagram-Mesh-2.jpg)
+
+<br>
 
 If a choice is made to build a partial mesh instead - resulting in less tunnel interfaces and therefore less subnets and IP addresses - then hair-pinning of traffic, via a _central site_ in cases when sites with IP flows between them don't have direct site-to-site VPNs, must be accepted.
 
-<br><br>
+##### Partial mesh:
+![](../raw/master/Images/Diagram-Mesh-3.jpg)
 
-##### Partial mesh with Site 3-to-Site 2 traffic flow highlighted:
-
-
+##### Partial mesh - _Site 2 to Site 3_ traffic flow:
+![](../raw/master/Images/Diagram-Mesh-4.jpg)
 
 <br>
 
