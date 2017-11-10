@@ -42,36 +42,58 @@
 #### Summary:
 ![](../raw/master/Images/Summary-ResourceGroups.jpg)
 
-<br>
+<br><br>
 
 ### Here is an example RG naming scheme for separate Dev+QA and Prod network/VPN overlays across 3 Azure Regions for a fictional application/service called ‘AAA’:
 
-
-
-
 - Storage Accounts - Disks.
-  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdisk-rg&lt;ID&gt;
+  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdisk-rg&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | RG Name Examples |
 | --- | --- | --- |
-| AAA - Dev and QA | West Europe | rb-we-aaa-dqa-sdisk-rg01 |
-|   | South East Asia | rb-sea-aaa-dqa-sdisk-rg01 |
-|   | East US | rb-eus-aaa-dqa-sdisk-rg01 |
-| AAA – Prod | West Europe | rb-we-aaa-prod-sdisk-rg01 |
-|   | South East Asia | rb-sea-aaa-prod-sdisk-rg01 |
-|   | East US | rb-eus-aaa-prod-sdisk-rg01 |
+| AAA - Dev and QA |     |     |
+|     | West Europe | rb-we-aaa-dqa-sdisk-rg01 |
+|     | South East Asia | rb-sea-aaa-dqa-sdisk-rg01 |
+|     | East US | rb-eus-aaa-dqa-sdisk-rg01 |
+|     |     |     |
+| AAA – Prod |     |     |
+|     | West Europe | rb-we-aaa-prod-sdisk-rg01 |
+|     | South East Asia | rb-sea-aaa-prod-sdisk-rg01 |
+|     | East US | rb-eus-aaa-prod-sdisk-rg01 |
+
+<br>
 
 - Storage Accounts – Diagnostics.
-  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdiag-rg&lt;ID&gt;
+  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdiag-rg&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | RG Name Examples |
 | --- | --- | --- |
-| AAA - Dev and QA | West Europe | rb-we-aaa-dqa-sdiag-rg01 |
-|   | South East Asia | rb-sea-aaa-dqa-sdiag-rg01 |
-|   | East US | rb-eus-aaa-dqa-sdiag-rg01 |
-| AAA - Prod | West Europe | rb-we-aaa-prod-sdiag-rg01 |
-|   | South East Asia | rb-sea-aaa-prod-sdiag-rg01 |
-|   | East US | rb-eus-aaa-prod-sdiag-rg01 |
+| AAA - Dev and QA |     |     |
+|     | West Europe | rb-we-aaa-dqa-sdiag-rg01 |
+|     | South East Asia | rb-sea-aaa-dqa-sdiag-rg01 |
+|     | East US | rb-eus-aaa-dqa-sdiag-rg01 |
+|     |     |     |
+| AAA – Prod |     |     |
+|     | West Europe | rb-we-aaa-prod-sdiag-rg01 |
+|     | South East Asia | rb-sea-aaa-prod-sdiag-rg01 |
+|     | East US | rb-eus-aaa-prod-sdiag-rg01 |
 
 Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not allow you to put CSR 1000v boot diagnostics logs in a separate storage account to the OS disks. &nbsp; These resource groups names are added for if you want to subsequently move the logging destination or if you're using this repo's templates.
 
+<br>
+- Public IPs – CSR 1000v Management.
+  - Naming Standard = **&lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-pipm-rg&lt;id&gt;**
+
+| Service/App Zone | Azure Region ('Site') | RG Name Examples |
+| --- | --- | --- |
+| AAA - Dev and QA |    |     |
+|     | West Europe | rb-we-aaa-dqa-pipm-rg01 |
+|     | South East Asia | rb-sea-aaa-dqa-pipm-rg01 |
+|     | East US | rb-eus-aaa-dqa-pipm-rg01 |
+|     |     |     |
+| AAA - Prod |     |     |
+|     | West Europe | rb-we-aaa-prod-pipm-rg01 |
+|     | South East Asia | rb-sea-aaa-prod-pipm-rg01 |
+|     | East US | rb-eus-aaa-prod-pipm-rg01 |
+
+<br>
