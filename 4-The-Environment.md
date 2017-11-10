@@ -15,22 +15,23 @@
 <br>
 
 Each of the subnets has a User Defined Route (UDR) table attached.  Here are the routes that will be added:
+
 | **Attached Subnet** | **Routes** |
 | --- | --- |
-| Management |   |
-|   | none |
-|   |   |
-| Outside |   |
-|   | DMZ prefix via CSR 1000v Outside (Gig2) interface IP address |
-|   | Inside prefix via CSR 1000v Outside (Gig2) interface IP address |
-|   |   |
-| DMZ |   |
-|   | 0.0.0.0/0 via CSR 1000v DMZ (Gig3) interface IP address |
-|   | Outside prefix via CSR 1000v DMZ (Gig3) interface IP address |
-|   | Inside prefix via CSR 1000v DMZ (Gig3) interface IP address |
-| Inside |   |
-|   | 0.0.0.0/0 via CSR 1000v DMZ (Gig4) interface IP address |
-|   | Outside prefix via CSR 1000v DMZ (Gig4) interface IP address |
-|   | DMZ prefix via CSR 1000v DMZ (Gig4) interface IP address |
+| Management |    |
+|    | none |
+|    |    |
+| Outside |    |
+|    | DMZ prefix via CSR 1000v Outside (Gig2) interface IP address |
+|    | Inside prefix via CSR 1000v Outside (Gig2) interface IP address |
+|    |    |
+| DMZ |    |
+|    | 0.0.0.0/0 via CSR 1000v DMZ (Gig3) interface IP address |
+|    | Outside prefix via CSR 1000v DMZ (Gig3) interface IP address |
+|    | Inside prefix via CSR 1000v DMZ (Gig3) interface IP address |
+| Inside |    |
+|    | 0.0.0.0/0 via CSR 1000v DMZ (Gig4) interface IP address |
+|    | Outside prefix via CSR 1000v DMZ (Gig4) interface IP address |
+|    | DMZ prefix via CSR 1000v DMZ (Gig4) interface IP address |
 
 <br>
