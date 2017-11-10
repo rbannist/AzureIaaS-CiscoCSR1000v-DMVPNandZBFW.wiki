@@ -2,7 +2,7 @@
 
 <br>
 
-![](https://github.com/rbannist/AzureIaaS-CiscoCSR1000v-DMVPNandZBFW/raw/master/Images/Diagram-GIF.gif)
+![](../raw/master/Images/Diagram-GIF.gif)
 
 <br>
 
