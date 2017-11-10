@@ -1,3 +1,7 @@
+# What is DMVPN and what are its USPs?
+
+<br>
+
 Take 3 sites, each with a pair of Active/Active HA routers. &nbsp; A small network. &nbsp; When using _normal_ IPSec site-to-site VPNs to build a full mesh of encrypted tunnels the following is needed:
 
 <ul><li>24 tunnel interfaces.<li>12 subnets.<li>24 IP addresses.</ul>
