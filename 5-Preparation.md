@@ -24,7 +24,9 @@
 <li>CSR 1000v ‘Nic-0’ NSGs.
 </ul>
 </ol>
-*OR*
+
+**OR**
+
 <ol START="3">
 <li>One RG for CSR 1000v deployments per-zone/service in each region if deploying CSR 1000v VMs using the templates in this repository (16.4 image with an Availability Set in the same RG).  Child Resources:
 <ul>
