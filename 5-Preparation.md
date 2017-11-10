@@ -50,185 +50,28 @@
 
 
 - Storage Accounts - Disks.
-  - **oo** Naming Standard = **&lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdisk-rg&lt;ID&gt;**
+  - Naming Standard = <orgprefix><regioncode><service><stage>-sdisk-rg<ID>
 
-| Service/App Zone | Azure Region (&#39;Site&#39;) | RG Name Examples |
+| Service/App Zone | Azure Region ('Site') | RG Name Examples |
 | --- | --- | --- |
 | AAA - Dev and QA | West Europe | rb-we-aaa-dqa-sdisk-rg01 |
-| North Europe | rb-ne-aaa-dqa-sdisk-rg01 |
-| East US | rb-eus-aaa-dqa-sdisk-rg01 |
+|   | South East Asia | rb-sea-aaa-dqa-sdisk-rg01 |
+|   | East US | rb-eus-aaa-dqa-sdisk-rg01 |
 | AAA – Prod | West Europe | rb-we-aaa-prod-sdisk-rg01 |
-| North Europe | rb-ne-aaa-prod-sdisk-rg01 |
-| East US | rb-eus-aaa-prod-sdisk-rg01 |
+|   | South East Asia | rb-sea-aaa-prod-sdisk-rg01 |
+|   | East US | rb-eus-aaa-prod-sdisk-rg01 |
 
 - Storage Accounts – Diagnostics.
-  - **oo** Naming Standard = **&lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdiag-rg&lt;ID&gt;**
+  - Naming Standard = <orgprefix><regioncode><service><stage>-sdiag-rg<ID>
 
-| Service/App Zone | Azure Region (&#39;Site&#39;) | RG Name Examples |
+| Service/App Zone | Azure Region ('Site') | RG Name Examples |
 | --- | --- | --- |
 | AAA - Dev and QA | West Europe | rb-we-aaa-dqa-sdiag-rg01 |
-| North Europe | rb-ne-aaa-dqa-sdiag-rg01 |
-| East US | rb-eus-aaa-dqa-sdiag-rg01 |
+|   | South East Asia | rb-sea-aaa-dqa-sdiag-rg01 |
+|   | East US | rb-eus-aaa-dqa-sdiag-rg01 |
 | AAA - Prod | West Europe | rb-we-aaa-prod-sdiag-rg01 |
-| North Europe | rb-ne-aaa-prod-sdiag-rg01 |
-| East US | rb-eus-aaa-prod-sdiag-rg01 |
+|   | South East Asia | rb-sea-aaa-prod-sdiag-rg01 |
+|   | East US | rb-eus-aaa-prod-sdiag-rg01 |
 
-Note.  At this time, the Marketplace template for the CSR 1000v does not allow you to put CSR 1000v boot diagnostics logs in a separate storage account to the OS disks.  These resource groups names are added for if you want to subsequently move the logging destination or if you&#39;re using the GitHub repo templates.
+Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not allow you to put CSR 1000v boot diagnostics logs in a separate storage account to the OS disks. &nbsp; These resource groups names are added for if you want to subsequently move the logging destination or if you're using this repo's templates.
 
-
-
-- Public IPs – CSR 1000v Management.
-  - **oo** Naming Standard = **&lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-pipm-rg&lt;ID&gt;**
-
-| Service/App Zone | Azure Region (&#39;Site&#39;) | RG Name Examples |
-| --- | --- | --- |
-| AAA - Dev and QA | West Europe | rb-we-aaa-dqa-pipm-rg01 |
-| North Europe | rb-ne-aaa-dqa-pipm-rg01 |
-| East US | rb-eus-aaa-dqa-pipm-rg01 |
-| AAA - Prod | West Europe | rb-we-aaa-prod-pipm-rg01 |
-| North Europe | rb-ne-aaa-prod-pipm-rg01 |
-| East US | rb-eus-aaa-prod-pipm-rg01 |
-
-- Public IPs – CSR 1000v &#39;Outside&#39; Interfaces (optional).
-  - **oo** Naming Standard = **&lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-pipd-rg&lt;ID&gt;**
-
-| Service/App Zone | Azure Region (&#39;Site&#39;) | RG Name Examples |
-| --- | --- | --- |
-| AAA - Dev and QA | West Europe | rb-we-aaa-dqa-pipd-rg01 |
-| North Europe | rb-ne-aaa-dqa-pipd-rg01 |
-| East US | rb-eus-aaa-dqa-pipd-rg01 |
-| AAA - Prod | West Europe | rb-we-aaa-prod-pipd-rg01 |
-| North Europe | rb-ne-aaa-prod-pipd-rg01 |
-| East US | rb-eus-aaa-prod-pipd-rg01 |
-
-- Connectivity Test VMs and all associated Resources such as Storage Accounts and NICs (optional).
-  - **oo** Naming Standard = **&lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-tstvm-rg&lt;ID&gt;**
-
-| Service/App Zone | Azure Region (&#39;Site&#39;) | RG Name Examples |
-| --- | --- | --- |
-| AAA - Dev and QA | West Europe (WE) | rb-we-aaa-dqa-tstvm-rg01 |
-| North Europe (NE) | rb-ne-aaa-dqa-tstvm-rg01 |
-| East US (EUS) | rb-eus-aaa-dqa-tstvm-rg01 |
-| AAA - Prod | West Europe (WE) | rb-we-aaa-prod-tstvm-rg01 |
-| North Europe (NE) | rb-ne-aaa-prod-tstvm-rg01 |
-| East US (EUS) | rb-eus-aaa-prod-tstvm-rg01 |
-
-- CSR 1000v associated Resources - common and static.
-  - **oo** Naming Standard = **&lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrcr-rg&lt;ID&gt;**
-
-| Service/App Zone | Azure Region (&#39;Site&#39;) | RG Name Examples |
-| --- | --- | --- |
-| AAA - Dev and QA | West Europe (WE) | rb-we-aaa-dqa-csrcr-rg01 |
-| North Europe (NE) | rb-ne-aaa-dqa-csrcr-rg01 |
-| East US (EUS) | rb-eus-aaa-dqa-csrcr-rg01 |
-| AAA - Prod | West Europe (WE) | rb-we-aaa-prod-csrcr-rg01 |
-| North Europe (NE) | rb-ne-aaa-prod-csrcr-rg01 |
-| East US (EUS) | rb-eus-aaa-prod-csrcr-rg01 |
-
-- CSR 1000v VMs - Initial and then subsequent deployments (Azure Marketplace).
-  - **oo** Naming Standard = **&lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;ID&gt;**
-
-| Service/App Zone | Azure Region (&#39;Site&#39;) | CSR 1000v HA Node | RG Name Examples |
-| --- | --- | --- | --- |
-| AAA - Dev and QA | West Europe (WE) | A | rb-we-aaa-dqa-csrvm-rg101
- &#39;111&#39;  &#39;121&#39;  1n1 |
-| B | rb-we-aaa-dqa-csrvm-rg102 &#39;112&#39;  &#39;122&#39;  1n2 |
-| North Europe (NE) | A | rb-ne-aaa-dqa-csrvm-rg101
- &#39;111&#39;  &#39;121&#39;  1n1 |
-| B | rb-ne-aaa-dqa-csrvm-rg102 &#39;112&#39;  &#39;122&#39;  1n2 |
-| East US (EUS) | A | rb-eus-aaa-dqa-csrvm-rg101
- &#39;111&#39;  &#39;121&#39;  1n1 |
-| B | rb-eus-aaa-dqa-csrvm-rg102 &#39;112&#39;  &#39;122&#39;  1n2 |
-| AAA - Prod | West Europe (WE) | A | rb-we-aaa-prod-csrvm-rg101
- &#39;111&#39;  &#39;121&#39;  1n1 |
-| B | rb-we-aaa-prod-csrvm-rg102 &#39;112&#39;  &#39;122&#39;  1n2 |
-| North Europe (NE) | A | rb-ne-aaa-prod-csrvm-rg101
- &#39;111&#39;  &#39;121&#39;  1n1 |
-| B | rb-ne-aaa-prod-csrvm-rg102 &#39;112&#39;  &#39;122&#39;  1n2 |
-| East US (EUS) | A | rb-eus-aaa-prod-csrvm-rg101
- &#39;111&#39;  &#39;121&#39;  1n1 |
-| B | rb-eus-aaa-prod-csrvm-rg102 &#39;112&#39;  &#39;122&#39;  1n2 |
-
-**or**
-
-- CSR 1000v VMs (GitHub repo template).
-  - **oo** Naming Standard = **&lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;ID&gt;**
-
-| Service/App Zone | Azure Region (&#39;Site&#39;) | CSR 1000v HA Node | RG Name Examples |
-| --- | --- | --- | --- |
-| AAA - Dev and QA | West Europe (WE) | A | rb-we-aaa-dqa-csrvm-rg01 |
-| B |
-| North Europe (NE) | A | rb-ne-aaa-dqa-csrvm-rg01 |
-| B |
-| East US (EUS) | A | rb-eus-aaa-dqa-csrvm-rg01 |
-| B |
-| AAA - Prod | West Europe (WE) | A | rb-we-aaa-prod-csrvm-rg01 |
-| B |
-| North Europe (NE) | A | rb-ne-aaa-prod-csrvm-rg01 |
-| B |
-| East US (EUS) | A | rb-eus-aaa-prod-csrvm-rg01 |
-| B |
-
-
-
-#### **Individual Resource naming examples for the same topology as above:**
-
-- Storage Accounts – Disks.
-  - Naming Standard = <orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;sadisk&lt;id&gt;
-
-| Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
-| --- | --- | --- | --- |
-| AAA - Dev and QA | West Europe | rb-we-aaa-dqa-sdisk-rg01 | rbweaaadqasadisk01 |
-| North Europe | rb-ne-aaa-dqa-sdisk-rg01 | rbneaaadqasadisk01 |
-| East US | rb-eus-aaa-dqa-sdisk-rg01 | rbeusaaadqasadisk01 |
-| AAA - Prod | West Europe | rb-we-aaa-prod-sdisk-rg01 | rbweaaaprodsadisk01 |
-| North Europe | rb-ne-aaa-prod-sdisk-rg01 | rbneaaaprodsadisk01 |
-| East US | rb-eus-aaa-prod-sdisk-rg01 | rbeusaaaprodsadisk01 |
-
-- Storage Accounts – Diagnostics.
-  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;sadiag&lt;id&gt;
-
-| Service/App Zone | Azure Region (&#39;Site&#39;) | Parent RG | Resource Name Examples |
-| --- | --- | --- | --- |
-| AAA - Dev and QA | West Europe | rb-we-aaa-dqa-sdisk-rg01 | rbweaaadqasadiag01 |
-| North Europe | rb-ne-aaa-dqa-sdisk-rg01 | rbneaaadqasadiag01 |
-| East US | rb-eus-aaa-dqa-sdisk-rg01 | rbeusaaadqasadiag01 |
-| AAA - Prod | West Europe | rb-we-aaa-prod-sdisk-rg01 | rbweaaaprodsadiag01 |
-| North Europe | rb-ne-aaa-prod-sdisk-rg01 | rbneaaaprodsadiag01 |
-| East US | rb-eus-aaa-prod-sdisk-rg01 | rbeusaaaprodsadiag01 |
-
-- Public IPs - Management.
-  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-pipm&lt;id&gt;
-
-| Service/App Zone | Azure Region (&#39;Site&#39;) | Parent RG | Resource Name Examples |
-| --- | --- | --- | --- |
-| AAA - Dev and QA | West Europe | rb-we-aaa-dqa-pipm-rg01 | rb-we-aaa-dqa-pipm01 |
-| rb-we-aaa-dqa-pipm02 |
-| North Europe | rb-ne-aaa-dqa-pipm-rg01 | rb-ne-aaa-dqa-pipm01 |
-| rb-ne-aaa-dqa-pipm02 |
-| East US | rb-eus-aaa-dqa-pipm-rg01 | rb-eus-aaa-dqa-pipm01 |
-| rb-eus-aaa-dqa-pipm02 |
-| AAA - Prod | West Europe | rb-we-aaa-prod-pipm-rg01 | rb-we-aaa-prod-pipm01 |
-| rb-we-aaa-prod-pipm02 |
-| North Europe | rb-ne-aaa-prod-pipm-rg01 | rb-ne-aaa-prod-pipm01 |
-| rb-ne-aaa-prod-pipm02 |
-| East US | rb-eus-aaa-prod-pipm-rg01 | rb-eus-aaa-prod-pipm01 |
-| rb-eus-aaa-prod-pipm02 |
-
-- Public IPs – CSR 1000v Outside Interfaces (Data plane).
-  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-pipd&lt;id&gt;
-
-| Service/App Zone | Azure Region (&#39;Site&#39;) | Parent RG | Resource Name Examples |
-| --- | --- | --- | --- |
-| AAA - Dev and QA | West Europe | rb-we-aaa-dqa-pipd-rg01 | rb-we-aaa-dqa-pipd01 |
-| rb-we-aaa-dqa-pipd02 |
-| North Europe | rb-ne-aaa-dqa-pipd-rg01 | rb-ne-aaa-dqa-pipd01 |
-| rb-ne-aaa-dqa-pipd02 |
-| East US | rb-eus-aaa-dqa-pipd-rg01 | rb-eus-aaa-dqa-pipd01 |
-| rb-eus-aaa-dqa-pipd02 |
-| AAA - Prod | West Europe | rb-we-aaa-prod-pipd-rg01 | rb-we-aaa-prod-pipd01 |
-| rb-we-aaa-prod-pipd02 |
-| North Europe | rb-ne-aaa-prod-pipd-rg01 | rb-ne-aaa-prod-pipd01 |
-| rb-ne-aaa-prod-pipd02 |
-| East US | rb-eus-aaa-prod-pipd-rg01 | rb-eus-aaa-prod-pipd01 |
-| rb-eus-aaa-prod-pipd02 |
