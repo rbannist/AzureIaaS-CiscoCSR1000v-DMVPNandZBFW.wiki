@@ -1,3 +1,5 @@
+# Features and solutions in-scope within this guide
+
 <br>
 
 | **Category** | **Feature(s)** |
