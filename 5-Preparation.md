@@ -17,7 +17,7 @@
 <li>Virtual Networks.
 <li>User Defined Route Tables.
 </ul>
-<li>Two _rolling ID count_ RGs for initial and then subsequent CSR 1000v deployments per-zone/service in each region if deploying CSR 1000v VMs from the Azure Marketplace (16.6 image – each VM deployment to a new/empty RG). &nbsp; Child resources:
+<li>Two __rolling ID count__ RGs for initial and then subsequent CSR 1000v deployments per-zone/service in each region if deploying CSR 1000v VMs from the Azure Marketplace (16.6 image – each VM deployment to a new/empty RG). &nbsp; Child resources:
 <ul>
 <li>CSR 1000v VMs – A and B nodes.
 <li>CSR 1000v NICs.
@@ -118,7 +118,7 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 
 <br>
 
-- Connectivity Test VMs and all associated Resources such as Storage Accounts and NICs (optional).
+- **Connectivity Test VMs and all associated Resources such as Storage Accounts and NICs (optional).**
   - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-tstvm-rg&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | RG Name Examples |
@@ -135,7 +135,7 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 
 <br>
 
-- CSR 1000v associated Resources - common and static.
+- **CSR 1000v associated Resources - common and static.**
   - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrcr-rg&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | RG Name Examples |
@@ -151,3 +151,70 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 |     | East US | rb-eus-aaa-prod-csrcr-rg01 |
 
 <br>
+
+- **CSR 1000v VMs - Initial and then subsequent deployments (Azure Marketplace).**
+  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | CSR 1000v HA Node | RG Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA |   |   |   |
+|   | West Europe |   |   |
+|   |   | A | rb-we-aaa-dqa-csrvm-rg101 <br> --> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
+|   |   | B | rb-we-aaa-dqa-csrvm-rg102 <br> --> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
+|   |   |   |   |
+|   | South East Asia |   |   |
+|   |   | A | rb-sea-aaa-dqa-csrvm-rg101 <br> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
+|   |   | B | rb-sea-aaa-dqa-csrvm-rg102 <br> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
+|   |   |   |   |
+|   | East US |   |   |
+|   |   | A | rb-eus-aaa-dqa-csrvm-rg101 <br> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
+|   |   | B | rb-eus-aaa-dqa-csrvm-rg102 <br> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
+|   |   |   |   |
+|   |   |   |   |
+| AAA - Prod |   |   |   |
+|   | West Europe |   |   |
+|   |   | A | rb-we-aaa-prod-csrvm-rg101 <br> --> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
+|   |   | B | rb-we-aaa-prod-csrvm-rg102 <br> --> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
+|   |   |   |   |
+|   | South East Asia |   |   |
+|   |   | A | rb-sea-aaa-prod-csrvm-rg101 <br> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
+|   |   | B | rb-sea-aaa-prod-csrvm-rg102 <br> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
+|   |   |   |   |
+|   | East US |   |   |
+|   |   | A | rb-eus-aaa-prod-csrvm-rg101 <br> &#39;111&#39; --> &#39;121&#39; --> 1n1 |
+|   |   | B | rb-eus-aaa-prod-csrvm-rg102 <br> &#39;112&#39; --> &#39;122&#39; --> 1n2 |
+
+<br>
+
+**OR**
+
+<br>
+
+- **CSR 1000v VMs (templates in this repo).**
+  - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | CSR 1000v HA Node | RG Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA |   |   |   |
+|   | West Europe |   |   |
+|   |   | A | rb-we-aaa-dqa-csrvm-rg01 |
+|   |   |   |   |
+|   | South East Asia |   |   |
+|   |   | A | rb-sea-aaa-dqa-csrvm-rg01 |
+|   |   |   |   |
+|   | East US |   |   |
+|   |   | A | rb-eus-aaa-dqa-csrvm-rg01 |
+|   |   |   |   |
+|   |   |   |   |
+| AAA - Prod |   |   |   |
+|   | West Europe |   |   |
+|   |   | A | rb-we-aaa-prod-csrvm-rg01 |
+|   |   |   |   |
+|   | South East Asia |   |   |
+|   |   | A | rb-sea-aaa-prod-csrvm-rg01 |
+|   |   |   |   |
+|   | East US |   |   |
+|   |   | A | rb-eus-aaa-prod-csrvm-rg01 |
+
+<br>
+
