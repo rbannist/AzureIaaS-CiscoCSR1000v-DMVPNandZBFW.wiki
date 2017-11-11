@@ -567,7 +567,7 @@ Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 
 
 <br>
 
-- CSR VM NIC (4 NIC SKU + This repo's templates).
+- **CSR VM NIC (4 NIC SKU + This repo's templates).**
   - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm&lt;id&gt;-nic&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | Associated CSR 1000v VM | Resource Name Examples |
@@ -639,6 +639,7 @@ Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 
 |     |     |     | rb-eus-aaa-prod-csrvm101-nic02 |
 |     |     |     | rb-eus-aaa-prod-csrvm101-nic03 |
 |     |     |     | rb-eus-aaa-prod-csrvm101-nic04 |
+|     |     |     |     |
 |     |     | rb-eus-aaa-prod-csrvm102|     |
 |     |     |     | rb-eus-aaa-prod-csrvm102-nic01 |
 |     |     |     | rb-eus-aaa-prod-csrvm102-nic02 |
