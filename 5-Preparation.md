@@ -209,7 +209,9 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 
 ### Individual Resource naming examples for the same topology as above:
 
-- Storage Accounts – Disks.
+<br>
+
+- **Storage Accounts – Disks.**
   - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;sadisk&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
@@ -226,7 +228,7 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 
 <br>
 
-- Storage Accounts – Diagnostics.
+- **Storage Accounts – Diagnostics.**
   - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;sadiag&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
@@ -243,7 +245,7 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 
 <br>
 
-- Public IPs - Management.
+- **Public IPs - Management.**
   - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-pipm&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
@@ -276,3 +278,38 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 |     |     | rb-eus-aaa-prod-pipm-rg01 | rb-eus-aaa-prod-pipm02 |
 
 <br>
+
+- **Public IPs - Data.**
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-pipd&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA |     |     |     |
+|     | West Europe |     |     |
+|     |     | rb-we-aaa-dqa-pipd-rg01 | rb-we-aaa-dqa-pipd01 |
+|     |     | rb-we-aaa-dqa-pipd-rg01 | rb-we-aaa-dqa-pipd02 |
+|     |     |     |     |
+|     | South East Asia |     |     |
+|     |     | rb-sea-aaa-dqa-pipd-rg01 | rb-sea-aaa-dqa-pipd01 |
+|     |     | rb-sea-aaa-dqa-pipm-rg01 | rb-sea-aaa-dqa-pipd02 |
+|     |     |     |     |
+|     | East US |     |     |
+|     |     | rb-eus-aaa-dqa-pipd-rg01 | rb-eus-aaa-dqa-pipd01 |
+|     |     | rb-eus-aaa-dqa-pipd-rg01 | rb-eus-aaa-dqa-pipd02 |
+|     |     |     |     |
+|     |     |     |     |
+| AAA - Prod |     |     |     |
+|     | West Europe |     |     |
+|     |     | rb-we-aaa-prod-pipd-rg01 | rb-we-aaa-prod-pipd01 |
+|     |     | rb-we-aaa-prod-pipd-rg01 | rb-we-aaa-prod-pipd02 |
+|     |     |     |     |
+|     | South East Asia |     |     |
+|     |     | rb-sea-aaa-prod-pipd-rg01 | rb-sea-aaa-prod-pipd01 |
+|     |     | rb-sea-aaa-prod-pipd-rg01 | rb-sea-aaa-prod-pipd02 |
+|     |     |     |     |
+|     | East US |     |     |
+|     |     | rb-eus-aaa-prod-pipd-rg01 | rb-eus-aaa-prod-pipd01 |
+|     |     | rb-eus-aaa-prod-pipd-rg01 | rb-eus-aaa-prod-pipd02 |
+
+<br>
+
