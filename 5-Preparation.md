@@ -646,4 +646,44 @@ Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 
 |     |     |     | rb-eus-aaa-prod-csrvm102-nic03 |
 |     |     |     | rb-eus-aaa-prod-csrvm102-nic04 |
 
+<br><br>
+
+***The naming convention above allows for:**
+
+- When using the Azure Marketplace offer:
+  - Deployment of new CSR VMs into new RGs.
+    - In cases of:
+      - Replacement of CSR VMs for IOS-XE upgrades.
+      - Replacement of CSR VMs post-failure.
+  - Common Resources remaining in place with easy identification of &#39;rogue&#39; resources that are auto-created each time that a CSR 1000v is deployed (e.g. new UDR Tables that aren&#39;t assigned to the Subnets).
+- When using either the Azure Marketplace offer or this repo&#39;s templates:
+  - RGs mapped to resource types and lifecycles.
+
+
+
+### **We also require IP address space allocation that provides a logical structure for:**
+
+1. 4 x Azure Subnets per-site/region, per-stage.
+  1. 24 in total = 8 per-site = 4 in &#39;DevQA&#39; VNet and 4 in &#39;Prod&#39; VNet.
+    1. CSR VMs and Connectivity Test VMs have NICs attached to these Subnets.
+2. 1 x Inter-site/region tunnel subnet, per-stage.
+  1. 2 in total.
+    1. 1 per-stage across all sites/regions.
+  2. These subnets are not configured/seen in Azure - they are in an abstracted namespace.
+  3. Each router has a single mGRE tunnel interface configured with an IP address in one of these 2 subnets.
+    1. DMVPN leverages these tunnels.
+3. 12 x Intra-site/region tunnel subnets, per-stage.
+  1. 2 per-HA router pair.
+     1. 1 in default (&#39;Management&#39;) VRF.
+     2. 1 in new &#39;PROD&#39; VRF.
+  2. These subnets are not configured in Azure - they are in an abstracted namespace.
+  3. VXLAN GPE tunnel interfaces are configured with IP addresses in these subnets.
+    1. Failure-detection leverages these intra-site/region tunnels.
+4. 2 x /32 Loopback interface subnets per-router.
+  1. 24 in total (6 routers = 12 per-stage).
+    1. 1 x Loopback interface per-router resides in the default VRF.
+    2. 1 x Loopback interface per-router resides in a &#39;PROD&#39; VRF.
+
 <br>
+
+_A single router:_
