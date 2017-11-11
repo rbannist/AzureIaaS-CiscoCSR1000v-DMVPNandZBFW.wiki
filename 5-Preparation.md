@@ -435,3 +435,55 @@ Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 
 |     |     |     |     | rb-eus-aaa-prod-vn01-gwsn01 |
 
 <br>
+
+- **UDR Tables.**
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-udrvn&lt;id&gt;sn&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Linked Subnet | Resource Name Examples |
+| --- | --- | --- | --- | --- |
+| AAA - Dev and QA |     |     |     |     |
+|     | West Europe | rb-we-aaa-dqa-csrcr-rg01 |     |     |
+|     |     |     | rb-we-aaa-dqa-vn01-sn01 | rb-we-aaa-dqa-udrvn01sn01 |
+|     |     |     | rb-we-aaa-dqa-vn01-sn02 | rb-we-aaa-dqa-udrvn01sn02 |
+|     |     |     | rb-we-aaa-dqa-vn01-sn03 | rb-we-aaa-dqa-udrvn01sn03 |
+|     |     |     | rb-we-aaa-dqa-vn01-sn04 | rb-we-aaa-dqa-udrvn01sn04 |
+|     |     |     | rb-we-aaa-dqa-vn01-gwsn01 | rb-we-aaa-dqa-udrvn01gwsn01 |
+|     |     |     |     |     |
+|     | South East Asia | rb-sea-aaa-dqa-csrcr-rg01 |     |     |
+|     |     |     | rb-sea-aaa-dqa-vn01-sn01 | rb-sea-aaa-dqa-udrvn01sn01 |
+|     |     |     | rb-sea-aaa-dqa-vn01-sn02 | rb-sea-aaa-dqa-udrvn01sn02 |
+|     |     |     | rb-sea-aaa-dqa-vn01-sn03 | rb-sea-aaa-dqa-udrvn01sn03 |
+|     |     |     | rb-sea-aaa-dqa-vn01-sn04 | rb-sea-aaa-dqa-udrvn01sn04 |
+|     |     |     | rb-sea-aaa-dqa-vn01-gwsn01 | rb-sea-aaa-dqa-udrvn01gwsn01 |
+|     |     |     |     |     |
+|     | East US | rb-eus-aaa-dqa-csrcr-rg01 |     |     |
+|     |     |     | rb-eus-aaa-dqa-vn01-sn01 | rb-eus-aaa-dqa-udrvn01sn01 |
+|     |     |     | rb-eus-aaa-dqa-vn01-sn02 | rb-eus-aaa-dqa-udrvn01sn02 |
+|     |     |     | rb-eus-aaa-dqa-vn01-sn03 | rb-eus-aaa-dqa-udrvn01sn03 |
+|     |     |     | rb-eus-aaa-dqa-vn01-sn04 | rb-eus-aaa-dqa-udrvn01sn04 |
+|     |     |     | rb-eus-aaa-dqa-vn01-gwsn01 | rb-eus-aaa-dqa-udrvn01gwsn01 |
+|     |     |     |     |     |
+|     |     |     |     |     |
+| AAA - Prod |     |     |     |     |
+|     | West Europe | rb-we-aaa-prod-csrcr-rg01 |     |     |
+|     |     |     | rb-we-aaa-prod-vn01-sn01 | rb-we-aaa-prod-udrvn01sn01 |
+|     |     |     | rb-we-aaa-prod-vn01-sn02 | rb-we-aaa-prod-udrvn01sn02 |
+|     |     |     | rb-we-aaa-prod-vn01-sn03 | rb-we-aaa-prod-udrvn01sn03 |
+|     |     |     | rb-we-aaa-prod-vn01-sn04 | rb-we-aaa-prod-udrvn01sn04 |
+|     |     |     | rb-we-aaa-prod-vn01-gwsn01 | rb-we-aaa-prod-udrvn01gwsn01 |
+|     |     |     |     |     |
+|     | South East Asia | rb-sea-aaa-prod-csrcr-rg01 |     |     |
+|     |     |     | rb-sea-aaa-prod-vn01-sn01 | rb-sea-aaa-prod-udrvn01sn01 |
+|     |     |     | rb-sea-aaa-prod-vn01-sn02 | rb-sea-aaa-prod-udrvn01sn02 |
+|     |     |     | rb-sea-aaa-prod-vn01-sn03 | rb-sea-aaa-prod-udrvn01sn03 |
+|     |     |     | rb-sea-aaa-prod-vn01-sn04 | rb-sea-aaa-prod-udrvn01sn04 |
+|     |     |     | rb-sea-aaa-prod-vn01-gwsn01 | rb-sea-aaa-prod-udrvn01gwsn01 |
+|     |     |     |     |     |
+|     | East US | rb-eus-aaa-prod-csrcr-rg01 |     |     |
+|     |     |     | rb-eus-aaa-prod-vn01-sn01 | rb-eus-aaa-prod-udrvn01sn01 |
+|     |     |     | rb-eus-aaa-prod-vn01-sn02 | rb-eus-aaa-prod-udrvn01sn02 |
+|     |     |     | rb-eus-aaa-prod-vn01-sn03 | rb-eus-aaa-prod-udrvn01sn03 |
+|     |     |     | rb-eus-aaa-prod-vn01-sn04 | rb-eus-aaa-prod-udrvn01sn04 |
+|     |     |     | rb-eus-aaa-prod-vn01-gwsn01 | rb-eus-aaa-prod-udrvn01gwsn01 |
+
+<br>
