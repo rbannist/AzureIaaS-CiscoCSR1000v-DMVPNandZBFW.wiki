@@ -8,7 +8,9 @@
 
 <br>
 
-The green cloud = the Azure backbone network.
+The green cloud = the Azure backbone network with the perimeter line of the cloud representing the connection of an Azure NIC into a VNet + Subnet.
+
+<br>
 
 Each green line denotes a connection from a 'Gigabit' interface or a Loopback interface on each CSR 1000v:
 <ol>
@@ -18,7 +20,17 @@ Each green line denotes a connection from a 'Gigabit' interface or a Loopback in
 <li>Gigabit4 = 'Inside'
 </ol>
 
-The thicker blue lines leaving each router represent a mGRE tunnel interface that dynamic tunnels will be built over.  2 colours = 2 separate topologies for 'Dev and QA' and 'Prod'.
+<br>
+
+All blue lines represent logical 'overlay' networks that are formed over the green 'underlay' paths.
+
+<br>
+
+Each of the thick blue lines leaving each router and meeting inside the cloud represent a mGRE tunnel interface that dynamic tunnels will be built over.  2 colours = 2 separate topologies for 'Dev and QA' and 'Prod'.
+
+<br>
+
+Lastly, the darker thick blue lines between pairs of routers represent VXLAN GPE tunnels.
 
 <br><br>
 
