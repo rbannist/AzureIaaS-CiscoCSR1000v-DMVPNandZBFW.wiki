@@ -572,38 +572,37 @@ Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 
 
 | Service/App Zone | Azure Region ('Site') | Associated CSR 1000v VM | Resource Name Examples |
 | --- | --- | --- | --- |
-|     |     |     |     |
 | AAA - Dev and QA |     |     |     |
 |     | West Europe |     |     |
-|     |     | rb-we-aaa-dqa-csrvm-rg101 |     |
+|     |     | rb-we-aaa-dqa-csrvm101 |     |
 |     |     |     | rb-we-aaa-dqa-csrvm101-nic01 |
 |     |     |     | rb-we-aaa-dqa-csrvm101-nic02 |
 |     |     |     | rb-we-aaa-dqa-csrvm101-nic03 |
 |     |     |     | rb-we-aaa-dqa-csrvm101-nic04 |
-|     |     | rb-we-aaa-dqa-csrvm-rg102 |     |
+|     |     | rb-we-aaa-dqa-csrvm102 |     |
 |     |     |     | rb-we-aaa-dqa-csrvm102-nic01 |
 |     |     |     | rb-we-aaa-dqa-csrvm102-nic02 |
 |     |     |     | rb-we-aaa-dqa-csrvm102-nic03 |
 |     |     |     | rb-we-aaa-dqa-csrvm102-nic04 |
 |     |     |     |     |
 |     | South East Asia |     |     |
-|     |     | rb-sea-aaa-dqa-csrvm-rg101 |     |
+|     |     | rb-sea-aaa-dqa-csrvm101 |     |
 |     |     |     | rb-sea-aaa-dqa-csrvm101-nic01 |
 |     |     |     | rb-sea-aaa-dqa-csrvm101-nic02 |
 |     |     |     | rb-sea-aaa-dqa-csrvm101-nic03 |
 |     |     |     | rb-sea-aaa-dqa-csrvm101-nic04 |
-|     |     | rb-sea-aaa-dqa-csrvm-rg102 |     |
+|     |     | rb-sea-aaa-dqa-csrvm102 |     |
 |     |     |     | rb-sea-aaa-dqa-csrvm102-nic01 |
 |     |     |     | rb-sea-aaa-dqa-csrvm102-nic01 |
 |     |     |     | rb-sea-aaa-dqa-csrvm102-nic01 |
 |     |     |     | rb-sea-aaa-dqa-csrvm102-nic01 |
 |     |     |     |     |
-|     |     | rb-eus-aaa-dqa-csrvm-rg101|     |
+|     |     | rb-eus-aaa-dqa-csrvm101|     |
 |     |     |     | rb-eus-aaa-dqa-csrvm101-nic01 |
 |     |     |     | rb-eus-aaa-dqa-csrvm101-nic02 |
 |     |     |     | rb-eus-aaa-dqa-csrvm101-nic03 |
 |     |     |     | rb-eus-aaa-dqa-csrvm101-nic04 |
-|     |     | rb-eus-aaa-dqa-csrvm-rg102|     |
+|     |     | rb-eus-aaa-dqa-csrvm102|     |
 |     |     |     | rb-eus-aaa-dqa-csrvm102-nic01 |
 |     |     |     | rb-eus-aaa-dqa-csrvm102-nic02 |
 |     |     |     | rb-eus-aaa-dqa-csrvm102-nic03 |
@@ -612,35 +611,35 @@ Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 
 |     |     |     |     |
 | AAA - Prod |     |     |     |
 |     | West Europe |     |     |
-|     |     | rb-we-aaa-prod-csrvm-rg101 |     |
+|     |     | rb-we-aaa-prod-csrvm101 |     |
 |     |     |     | rb-we-aaa-prod-csrvm101-nic01 |
 |     |     |     | rb-we-aaa-prod-csrvm101-nic02 |
 |     |     |     | rb-we-aaa-prod-csrvm101-nic03 |
 |     |     |     | rb-we-aaa-prod-csrvm101-nic04 |
-|     |     | rb-we-aaa-prod-csrvm-rg102 |     |
+|     |     | rb-we-aaa-prod-csrvm102 |     |
 |     |     |     | rb-we-aaa-prod-csrvm102-nic01 |
 |     |     |     | rb-we-aaa-prod-csrvm102-nic02 |
 |     |     |     | rb-we-aaa-prod-csrvm102-nic03 |
 |     |     |     | rb-we-aaa-prod-csrvm102-nic04 |
 |     |     |     |     |
 |     | South East Asia |     |     |
-|     |     | rb-sea-aaa-prod-csrvm-rg101 |     |
+|     |     | rb-sea-aaa-prod-csrvm101 |     |
 |     |     |     | rb-sea-aaa-prod-csrvm101-nic01 |
 |     |     |     | rb-sea-aaa-prod-csrvm101-nic02 |
 |     |     |     | rb-sea-aaa-prod-csrvm101-nic03 |
 |     |     |     | rb-sea-aaa-prod-csrvm101-nic04 |
-|     |     | rb-sea-aaa-prod-csrvm-rg102 |     |
+|     |     | rb-sea-aaa-prod-csrvm102 |     |
 |     |     |     | rb-sea-aaa-prod-csrvm102-nic01 |
 |     |     |     | rb-sea-aaa-prod-csrvm102-nic01 |
 |     |     |     | rb-sea-aaa-prod-csrvm102-nic01 |
 |     |     |     | rb-sea-aaa-prod-csrvm102-nic01 |
 |     |     |     |     |
-|     |     | rb-eus-aaa-prod-csrvm-rg101|     | 
+|     |     | rb-eus-aaa-prod-csrvm101|     | 
 |     |     |     | rb-eus-aaa-prod-csrvm101-nic01 |
 |     |     |     | rb-eus-aaa-prod-csrvm101-nic02 |
 |     |     |     | rb-eus-aaa-prod-csrvm101-nic03 |
 |     |     |     | rb-eus-aaa-prod-csrvm101-nic04 |
-|     |     | rb-eus-aaa-prod-csrvm-rg102|     |
+|     |     | rb-eus-aaa-prod-csrvm102|     |
 |     |     |     | rb-eus-aaa-prod-csrvm102-nic01 |
 |     |     |     | rb-eus-aaa-prod-csrvm102-nic02 |
 |     |     |     | rb-eus-aaa-prod-csrvm102-nic03 |
