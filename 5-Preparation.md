@@ -17,7 +17,7 @@
 <li>Virtual Networks.
 <li>User Defined Route Tables.
 </ul>
-<li>Two __rolling ID count__ RGs for initial and then subsequent CSR 1000v deployments per-zone/service in each region if deploying CSR 1000v VMs from the Azure Marketplace (16.6 image – each VM deployment to a new/empty RG). &nbsp; Child resources:
+<li>Two <i>rolling ID count</i> RGs for initial and then subsequent CSR 1000v deployments per-zone/service in each region if deploying CSR 1000v VMs from the Azure Marketplace (16.6 image – each VM deployment to a new/empty RG). &nbsp; Child resources:
 <ul>
 <li>CSR 1000v VMs – A and B nodes.
 <li>CSR 1000v NICs.
@@ -39,7 +39,7 @@
 
 <br>
 
-#### Summary:
+#### Summary (green dashed lines denote RG boundaries):
 ![](../raw/master/Images/Summary-ResourceGroups.jpg)
 
 <br><br>
