@@ -314,7 +314,7 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 <br>
 
 - **Connectivity Test VMs** (1 per-zone/site for &#39;Inside&#39; subnet or 2 per-zone/site for &#39;Inside&#39; and &#39;DMZ&#39; subnets).
-  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-tstvm&lt;id&gt;  ** ** (15 character limit: **&lt;service&gt;&lt;regioncode&gt;tst&lt;id&gt; )
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-tstvm&lt;id&gt;  (15 character limit: &lt;service&gt;&lt;regioncode&gt;tst&lt;id&gt; )
 
 | Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
 | --- | --- | --- | --- |
@@ -335,12 +335,18 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 
 | Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
 | --- | --- | --- | --- |
-| AAA - Dev and QA | West Europe | rb-we-aaa-dqa-tstvm-rg01 | rb-we-aaa-dqa-tstvm01-nic01 |
-| South East Asia | rb-sea-aaa-dqa-tstvm-rg01 | rb-sea-aaa-dqa-tstvm01-nic01 |
-| East US | rb-eus-aaa-dqa-tstvm-rg01 | rb-eus-aaa-dqa-tstvm01-nic01 |
-| AAA - Prod | West Europe | rb-we-aaa-prod-tstvm-rg01 | rb-we-aaa-prod-tstvm01-nic01 |
-| South East Asia | rb-sea-aaa-prod-tstvm-rg01 | rb-sea-aaa-prod-tstvm01-nic01 |
-| East US | rb-eus-aaa-prod-tstvm-rg01 | rb-eus-aaa-prod-tstvm01-nic01 |
+| AAA - Dev and QA |     |     |     |
+|     | West Europe | rb-we-aaa-dqa-tstvm-rg01 | rb-we-aaa-dqa-tstvm01-nic01 |
+|     | South East Asia | rb-sea-aaa-dqa-tstvm-rg01 | rb-sea-aaa-dqa-tstvm01-nic01 |
+|     | East US | rb-eus-aaa-dqa-tstvm-rg01 | rb-eus-aaa-dqa-tstvm01-nic01 |
+|     |     |     |     |
+| AAA - Prod |     |     |     |
+|     | West Europe | rb-we-aaa-prod-tstvm-rg01 | rb-we-aaa-prod-tstvm01-nic01 |
+|     | South East Asia | rb-sea-aaa-prod-tstvm-rg01 | rb-sea-aaa-prod-tstvm01-nic01 |
+|     | East US | rb-eus-aaa-prod-tstvm-rg01 | rb-eus-aaa-prod-tstvm01-nic01 |
+
+
+<br>
 
 - **Availability Sets for CSR 1000v VMs.**
   - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm-as&lt;id&gt;
