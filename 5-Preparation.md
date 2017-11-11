@@ -205,5 +205,74 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 |   | South East Asia | rb-sea-aaa-prod-csrvm-rg01 |
 |   | East US | rb-eus-aaa-prod-csrvm-rg01 |
 
+<br><br>
+
+### Individual Resource naming examples for the same topology as above:
+
+- Storage Accounts – Disks.
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;sadisk&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA |     |     |     |
+|     | West Europe | rb-we-aaa-dqa-sdisk-rg01 | rbweaaadqasadisk01 |
+|     | South East Asia | rb-sea-aaa-dqa-sdisk-rg01 | rbneaaadqasadisk01 |
+|     | East US | rb-eus-aaa-dqa-sdisk-rg01 | rbeusaaadqasadisk01 |
+|     |     |     |     |
+| AAA - Prod |     |     |     |
+|     | West Europe | rb-we-aaa-prod-sdisk-rg01 | rbweaaaprodsadisk01 |
+|     | South East Asia | rb-sea-aaa-prod-sdisk-rg01 | rbneaaaprodsadisk01 |
+|     | East US | rb-eus-aaa-prod-sdisk-rg01 | rbeusaaaprodsadisk01 |
+
 <br>
 
+- Storage Accounts – Diagnostics.
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;sadiag&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA |     |     |     |
+|     | West Europe | rb-we-aaa-dqa-sdiag-rg01 | rbweaaadqasadiag01 |
+|     | South East Asia | rb-sea-aaa-dqa-sdiag-rg01 | rbneaaadqasadiag01 |
+|     | East US | rb-eus-aaa-dqa-sdiag-rg01 | rbeusaaadqasadiag01 |
+|     |     |     |     |
+| AAA - Prod |     |     |     |
+|     | West Europe | rb-we-aaa-prod-sdiag-rg01 | rbweaaaprodsadiag01 |
+|     | South East Asia | rb-sea-aaa-prod-sdiag-rg01 | rbneaaaprodsadiag01 |
+|     | East US | rb-eus-aaa-prod-sdiag-rg01 | rbeusaaaprodsadiag01 |
+
+<br>
+
+- Public IPs - Management.
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-pipm&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA |     |     |     |
+|     | West Europe |     |     |
+|     |     | rb-we-aaa-dqa-pipm-rg01 | rb-we-aaa-dqa-pipm01 |
+|     |     | rb-we-aaa-dqa-pipm-rg01 | rb-we-aaa-dqa-pipm02 |
+|     |     |     |     |
+|     | South East Asia |     |     |
+|     |     | rb-sea-aaa-dqa-pipm-rg01 | rb-sea-aaa-dqa-pipm01 |
+|     |     | rb-sea-aaa-dqa-pipm-rg01 | rb-sea-aaa-dqa-pipm02 |
+|     |     |     |     |
+|     | East US |     |     |
+|     |     | rb-eus-aaa-dqa-pipm-rg01 | rb-eus-aaa-dqa-pipm01 |
+|     |     | rb-eus-aaa-dqa-pipm-rg01 | rb-eus-aaa-dqa-pipm02 |
+|     |     |     |     |
+|     |     |     |     |
+| AAA - Prod |     |     |     |
+|     | West Europe |     |     |
+|     |     | rb-we-aaa-prod-pipm-rg01 | rb-we-aaa-prod-pipm01 |
+|     |     | rb-we-aaa-prod-pipm-rg01 | rb-we-aaa-prod-pipm02 |
+|     |     |     |     |
+|     | South East Asia |     |     |
+|     |     | rb-sea-aaa-prod-pipm-rg01 | rb-sea-aaa-prod-pipm01 |
+|     |     | rb-sea-aaa-prod-pipm-rg01 | rb-sea-aaa-prod-pipm02 |
+|     |     |     |     |
+|     | East US |     |     |
+|     |     | rb-eus-aaa-prod-pipm-rg01 | rb-eus-aaa-prod-pipm01 |
+|     |     | rb-eus-aaa-prod-pipm-rg01 | rb-eus-aaa-prod-pipm02 |
+
+<br>
