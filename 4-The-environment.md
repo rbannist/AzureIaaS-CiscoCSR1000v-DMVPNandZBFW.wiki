@@ -6,6 +6,20 @@
 
 ![](../raw/master/Images/Diagram-HighLevel.jpg)
 
+<br>
+
+The green cloud = the Azure backbone network.
+
+Each green line denotes a connection from a 'Gigabit' interface or a Loopback interface on each CSR 1000v:
+<ol>
+<li>Gigabit1 = 'Management' (not shown - same path as 'Outside')
+<li>Gigabit2 = 'Outside'
+<li>Gigabit3 = 'DMZ'
+<li>Gigabit4 = 'Inside'
+</ol>
+
+The thicker blue lines leaving each router represent a mGRE tunnel interface that dynamic tunnels will be built over.  2 colours = 2 separate topologies for 'Dev and QA' and 'Prod'.
+
 <br><br>
 
 ## A view of a single stage's resources in a single site from an Azure perspective:
