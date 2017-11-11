@@ -487,3 +487,163 @@ Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 
 |     |     |     | rb-eus-aaa-prod-vn01-gwsn01 | rb-eus-aaa-prod-udrvn01gwsn01 |
 
 <br>
+
+- **CSR 1000v VMs - Azure Marketplace.**
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA |     |     |     |
+|     | West Europe |     |     |
+|     |     | rb-we-aaa-dqa-csrvm-rg101 | rb-we-aaa-dqa-csrvm101 |
+|     |     | rb-we-aaa-dqa-csrvm-rg102 | rb-we-aaa-dqa-csrvm102 |
+|     |     |     |     |
+|     | South East Asia |     |     |
+|     |     | rb-sea-aaa-dqa-csrvm-rg101 | rb-sea-aaa-dqa-csrvm101 |
+|     |     | rb-sea-aaa-dqa-csrvm-rg102 | rb-sea-aaa-dqa-csrvm102 |
+|     |     |     |     |
+|     | East US |     |     |
+|     |     | rb-eus-aaa-dqa-csrvm-rg101 | rb-eus-aaa-dqa-csrvm101 |
+|     |     | rb-eus-aaa-dqa-csrvm-rg102 | rb-eus-aaa-dqa-csrvm102 |
+|     |     |     |     |
+|     |     |     |     |
+| AAA - Prod |     |     |     |
+|     | West Europe |     |     |
+|     |     | rb-we-aaa-prod-csrvm-rg101 | rb-we-aaa-prod-csrvm101 |
+|     |     | rb-we-aaa-prod-csrvm-rg102 | rb-we-aaa-prod-csrvm102 |
+|     |     |     |     |
+|     | South East Asia |     |     |
+|     |     | rb-sea-aaa-prod-csrvm-rg101 | rb-sea-aaa-prod-csrvm101 |
+|     |     | rb-sea-aaa-prod-csrvm-rg102 | rb-sea-aaa-prod-csrvm102 |
+|     |     |     |     |
+|     | East US |     |     |
+|     |     | rb-eus-aaa-prod-csrvm-rg101 | rb-eus-aaa-prod-csrvm101 |
+|     |     | rb-eus-aaa-prod-csrvm-rg102 | rb-eus-aaa-prod-csrvm102 |
+
+<br>
+
+**OR**
+
+<br>
+
+- **CSR 1000v VMs – This repo's templates.**
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA |     |     |     |
+|     | West Europe |     |     |
+|     |     | rb-we-aaa-dqa-csrvm-rg01 |     |
+|     |     |     | rb-we-aaa-dqa-csrvm101 |
+|     |     |     | rb-we-aaa-dqa-csrvm102 |
+|     |     |     |     |
+|     | South East Asia |     |     |
+|     |     | rb-sea-aaa-dqa-csrvm-rg01 |     |
+|     |     |     | rb-sea-aaa-dqa-csrvm101 |
+|     |     |     | rb-sea-aaa-dqa-csrvm102 |
+|     |     |     |     |
+|     | East US |     |     |
+|     |     | rb-eus-aaa-dqa-csrvm-rg01 |     |
+|     |     |     | rb-eus-aaa-dqa-csrvm101 |
+|     |     |     | rb-eus-aaa-dqa-csrvm102 |
+|     |     |     |     |
+|     |     |     |     |
+| AAA - Prod |     |     |     |
+|     | West Europe |     |     |
+|     |     | rb-we-aaa-prod-csrvm-rg01 |     |
+|     |     |     | rb-we-aaa-prod-csrvm101 |
+|     |     |     | rb-we-aaa-prod-csrvm102 |
+|     |     |     |     |
+|     | South East Asia |     |     |
+|     |     | rb-sea-aaa-prod-csrvm-rg01 |     |
+|     |     |     | rb-sea-aaa-prod-csrvm101 |
+|     |     |     | rb-sea-aaa-prod-csrvm102 |
+|     |     |     |     |
+|     | East US |     |     |
+|     |     | rb-eus-aaa-prod-csrvm-rg01 |     |
+|     |     |     | rb-eus-aaa-prod-csrvm101 |
+|     |     |     | rb-eus-aaa-prod-csrvm102 |
+
+
+<br>
+
+- CSR VM NIC (4 NIC SKU + This repo's templates).
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm&lt;id&gt;-nic&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | Associated CSR 1000v VM | Resource Name Examples |
+| --- | --- | --- | --- |
+|     |     |     |     |
+| AAA - Dev and QA |     |     |     |
+|     | West Europe |     |     |
+|     |     | rb-we-aaa-dqa-csrvm-rg101 |     |
+|     |     |     | rb-we-aaa-dqa-csrvm101-nic01 |
+|     |     |     | rb-we-aaa-dqa-csrvm101-nic02 |
+|     |     |     | rb-we-aaa-dqa-csrvm101-nic03 |
+|     |     |     | rb-we-aaa-dqa-csrvm101-nic04 |
+|     |     | rb-we-aaa-dqa-csrvm-rg102 |     |
+|     |     |     | rb-we-aaa-dqa-csrvm102-nic01 |
+|     |     |     | rb-we-aaa-dqa-csrvm102-nic02 |
+|     |     |     | rb-we-aaa-dqa-csrvm102-nic03 |
+|     |     |     | rb-we-aaa-dqa-csrvm102-nic04 |
+|     |     |     |     |
+|     | South East Asia |     |     |
+|     |     | rb-sea-aaa-dqa-csrvm-rg101 |     |
+|     |     |     | rb-sea-aaa-dqa-csrvm101-nic01 |
+|     |     |     | rb-sea-aaa-dqa-csrvm101-nic02 |
+|     |     |     | rb-sea-aaa-dqa-csrvm101-nic03 |
+|     |     |     | rb-sea-aaa-dqa-csrvm101-nic04 |
+|     |     | rb-sea-aaa-dqa-csrvm-rg102 |     |
+|     |     |     | rb-sea-aaa-dqa-csrvm102-nic01 |
+|     |     |     | rb-sea-aaa-dqa-csrvm102-nic01 |
+|     |     |     | rb-sea-aaa-dqa-csrvm102-nic01 |
+|     |     |     | rb-sea-aaa-dqa-csrvm102-nic01 |
+|     |     |     |     |
+|     |     | rb-eus-aaa-dqa-csrvm-rg101|     |
+|     |     |     | rb-eus-aaa-dqa-csrvm101-nic01 |
+|     |     |     | rb-eus-aaa-dqa-csrvm101-nic02 |
+|     |     |     | rb-eus-aaa-dqa-csrvm101-nic03 |
+|     |     |     | rb-eus-aaa-dqa-csrvm101-nic04 |
+|     |     | rb-eus-aaa-dqa-csrvm-rg102|     |
+|     |     |     | rb-eus-aaa-dqa-csrvm102-nic01 |
+|     |     |     | rb-eus-aaa-dqa-csrvm102-nic02 |
+|     |     |     | rb-eus-aaa-dqa-csrvm102-nic03 |
+|     |     |     | rb-eus-aaa-dqa-csrvm102-nic04 |
+|     |     |     |     |
+|     |     |     |     |
+| AAA - Prod |     |     |     |
+|     | West Europe |     |     |
+|     |     | rb-we-aaa-prod-csrvm-rg101 |     |
+|     |     |     | rb-we-aaa-prod-csrvm101-nic01 |
+|     |     |     | rb-we-aaa-prod-csrvm101-nic02 |
+|     |     |     | rb-we-aaa-prod-csrvm101-nic03 |
+|     |     |     | rb-we-aaa-prod-csrvm101-nic04 |
+|     |     | rb-we-aaa-prod-csrvm-rg102 |     |
+|     |     |     | rb-we-aaa-prod-csrvm102-nic01 |
+|     |     |     | rb-we-aaa-prod-csrvm102-nic02 |
+|     |     |     | rb-we-aaa-prod-csrvm102-nic03 |
+|     |     |     | rb-we-aaa-prod-csrvm102-nic04 |
+|     |     |     |     |
+|     | South East Asia |     |     |
+|     |     | rb-sea-aaa-prod-csrvm-rg101 |     |
+|     |     |     | rb-sea-aaa-prod-csrvm101-nic01 |
+|     |     |     | rb-sea-aaa-prod-csrvm101-nic02 |
+|     |     |     | rb-sea-aaa-prod-csrvm101-nic03 |
+|     |     |     | rb-sea-aaa-prod-csrvm101-nic04 |
+|     |     | rb-sea-aaa-prod-csrvm-rg102 |     |
+|     |     |     | rb-sea-aaa-prod-csrvm102-nic01 |
+|     |     |     | rb-sea-aaa-prod-csrvm102-nic01 |
+|     |     |     | rb-sea-aaa-prod-csrvm102-nic01 |
+|     |     |     | rb-sea-aaa-prod-csrvm102-nic01 |
+|     |     |     |     |
+|     |     | rb-eus-aaa-prod-csrvm-rg101|     | 
+|     |     |     | rb-eus-aaa-prod-csrvm101-nic01 |
+|     |     |     | rb-eus-aaa-prod-csrvm101-nic02 |
+|     |     |     | rb-eus-aaa-prod-csrvm101-nic03 |
+|     |     |     | rb-eus-aaa-prod-csrvm101-nic04 |
+|     |     | rb-eus-aaa-prod-csrvm-rg102|     |
+|     |     |     | rb-eus-aaa-prod-csrvm102-nic01 |
+|     |     |     | rb-eus-aaa-prod-csrvm102-nic02 |
+|     |     |     | rb-eus-aaa-prod-csrvm102-nic03 |
+|     |     |     | rb-eus-aaa-prod-csrvm102-nic04 |
+
+<br>
