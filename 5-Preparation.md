@@ -279,7 +279,7 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 
 <br>
 
-- **Public IPs - Data.**
+- **Public IPs - CSR 1000v Outside Interfaces (Data plane).**
   - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-pipd&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
@@ -313,3 +313,52 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 
 <br>
 
+- **Connectivity Test VMs** (1 per-zone/site for &#39;Inside&#39; subnet or 2 per-zone/site for &#39;Inside&#39; and &#39;DMZ&#39; subnets).
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-tstvm&lt;id&gt;  ** ** (15 character limit: **&lt;service&gt;&lt;regioncode&gt;tst&lt;id&gt; )
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA |     |     |     |
+|     | West Europe | rb-we-aaa-dqa-tstvm-rg01 | rb-we-aaa-dqa-tstvm01  (15: aaadqawetst1) |
+|     | South East Asia | rb-sea-aaa-dqa-tstvm-rg01 | rb-sea-aaa-dqa-tstvm01  (15: aaadqanetst1) |
+|     | East US | rb-eus-aaa-dqa-tstvm-rg01 | rb-eus-aaa-dqa-tstvm01  (15: aaadqaeustst1) |
+|     |     |     |     |
+| AAA - Prod |     |     |     |
+|     | West Europe | rb-we-aaa-prod-tstvm-rg01 | rb-we-aaa-prod-tstvm01  (15: aaaprodwetst1) |
+|     | South East Asia | rb-sea-aaa-prod-tstvm-rg01 | rb-sea-aaa-prod-tstvm01  (15: aaaprodnetst1) |
+|     | East US | rb-eus-aaa-prod-tstvm-rg01 | rb-eus-aaa-prod-tstvm01  (15: aaaprodeustst1) |
+
+<br>
+
+- **Connectivity Test VMs&#39; NICs.**
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-tstvm&lt;id&gt;-nic&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA | West Europe | rb-we-aaa-dqa-tstvm-rg01 | rb-we-aaa-dqa-tstvm01-nic01 |
+| South East Asia | rb-sea-aaa-dqa-tstvm-rg01 | rb-sea-aaa-dqa-tstvm01-nic01 |
+| East US | rb-eus-aaa-dqa-tstvm-rg01 | rb-eus-aaa-dqa-tstvm01-nic01 |
+| AAA - Prod | West Europe | rb-we-aaa-prod-tstvm-rg01 | rb-we-aaa-prod-tstvm01-nic01 |
+| South East Asia | rb-sea-aaa-prod-tstvm-rg01 | rb-sea-aaa-prod-tstvm01-nic01 |
+| East US | rb-eus-aaa-prod-tstvm-rg01 | rb-eus-aaa-prod-tstvm01-nic01 |
+
+- **Availability Sets for CSR 1000v VMs.**
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm-as&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA |     |     |     |
+|     | West Europe | rb-we-aaa-dqa-csrvm-rg01 | rb-we-aaa-dqa-csrvm-as01 |
+|     | South East Asia | rb-sea-aaa-dqa-csrvm-rg01 | rb-sea-aaa-dqa-csrvm-as01 |
+|     | East US | rb-eus-aaa-dqa-csrvm-rg01 | rb-eus-aaa-dqa-csrvm-as01 |
+|     |     |     |     |
+| AAA - Prod |     |     |     |
+|     | West Europe | rb-we-aaa-prod-csrvm-rg01 | rb-we-aaa-prod-csrvm-as01 |
+|     | South East Asia | rb-sea-aaa-prod-csrvm-rg01 | rb-sea-aaa-prod-csrvm-as01 |
+|     | East US | rb-eus-aaa-prod-csrvm-rg01 | rb-eus-aaa-prod-csrvm-as01 |
+
+<br>
+
+Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 1000v VMs in Availability Sets as all new deployments go in new/empty RGs.  These resources are added for if you&#39;re using the GitHub repo templates or as a future-proofing exercise should Cisco add the ability to deploy to existing RGs in future releases.
+
+<br>
