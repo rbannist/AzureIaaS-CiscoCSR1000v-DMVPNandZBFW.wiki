@@ -5,27 +5,27 @@
 | **Category** | **Feature(s)** |
 | --- | --- |
 |     |     |
-| Identity |     |
+| ***Identity*** |     |
 |          | Authentication, Authorization, and Accounting (AAA) |
 |     |     |
-| Routing |     |
+| ***Routing*** |     |
 |     | Virtual Routing and Forwarding (VRF) |
 |     | Open Shortest Path First (OSPF) |
 |     | Border Gateway Protocol (BGP)  |
 |     |     |
-| Tunneling and Virtual Private Networks |     |
+| ***Tunneling and Virtual Private Networks*** |     |
 |     | Dynamic Multipoint Virtual Private Network (DMVPN) |
 |     | Virtual eXtensible Local Area Network (VXLAN) |
 |     | Multipoint Generic Routing Encapsulation (mGRE) |
 |     |     |
-| Packet Inspection |     |
+| ***Packet Inspection*** |     |
 |     | Network-Based Application Recognition Version 2 (NBAR2) |
 |     |     |
-| Packet Filtering and Context-based Firewall/Filtering |     |
+| ***Packet Filtering and Context-based Firewall/Filtering*** |     |
 |     | Access Control List (ACL) |
 |     | Zone-based Firewall (ZBFW) |
 |     |     |
-| Other |     |
+| ***Other*** |     |
 |     | Network Address Translation (NAT) |
 |     | Bidirectional Forwarding Detection (BFD) |
 |     | Next Hop Resolution Protocol (NHRP) |
