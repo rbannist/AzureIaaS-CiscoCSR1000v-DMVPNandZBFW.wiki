@@ -398,12 +398,14 @@ Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 
 |     |     |     |     | rb-we-aaa-dqa-vn01-gwsn01 |
 |     |     |     |     |     |
 |     | South East Asia | rb-sea-aaa-dqa-csrcr-rg01 | rb-sea-aaa-dqa-vn01 |     |
+|     |     |     |     | rb-sea-aaa-dqa-vn01-sn01 |
 |     |     |     |     | rb-sea-aaa-dqa-vn01-sn02 |
 |     |     |     |     | rb-sea-aaa-dqa-vn01-sn03 |
 |     |     |     |     | rb-sea-aaa-dqa-vn01-sn04 |
 |     |     |     |     | rb-sea-aaa-dqa-vn01-gwsn01 |
 |     |     |     |     |     |
-|     | East US | rb-eus-aaa-dqa-csrcr-rg01 | rb-eus-aaa-dqa-vn01 | rb-eus-aaa-dqa-vn01-sn01 |
+|     | East US | rb-eus-aaa-dqa-csrcr-rg01 | rb-eus-aaa-dqa-vn01 |     |
+|     |     |     |     | rb-eus-aaa-dqa-vn01-sn01 |
 |     |     |     |     | rb-eus-aaa-dqa-vn01-sn02 |
 |     |     |     |     | rb-eus-aaa-dqa-vn01-sn03 |
 |     |     |     |     | rb-eus-aaa-dqa-vn01-sn04 |
@@ -412,18 +414,21 @@ Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 
 |     |     |     |     |     |
 | AAA - Prod |     |     |     |     |
 |     | West Europe | rb-we-aaa-prod-csrcr-rg01 | rb-we-aaa-prod-vn01 |     |
+|     |     |     |     | rb-we-aaa-prod-vn01-sn01 |
 |     |     |     |     | rb-we-aaa-prod-vn01-sn02 |
 |     |     |     |     | rb-we-aaa-prod-vn01-sn03 |
 |     |     |     |     | rb-we-aaa-prod-vn01-sn04 |
 |     |     |     |     | rb-we-aaa-prod-vn01-gwsn01 |
 |     |     |     |     |     |
 |     | South East Asia | rb-sea-aaa-prod-csrcr-rg01 | rb-sea-aaa-prod-vn01 |     |
+|     |     |     |     | rb-sea-aaa-prod-vn01-sn01 |
 |     |     |     |     | rb-sea-aaa-prod-vn01-sn02 |
 |     |     |     |     | rb-sea-aaa-prod-vn01-sn03 |
 |     |     |     |     | rb-sea-aaa-prod-vn01-sn04 |
 |     |     |     |     | rb-sea-aaa-prod-vn01-gwsn01 |
 |     |     |     |     |     |
 |     | East US | rb-eus-aaa-prod-csrcr-rg01 | rb-eus-aaa-prod-vn01 |     |
+|     |     |     |     | rb-eus-aaa-prod-vn01-sn01 |
 |     |     |     |     | rb-eus-aaa-prod-vn01-sn02 |
 |     |     |     |     | rb-eus-aaa-prod-vn01-sn03 |
 |     |     |     |     | rb-eus-aaa-prod-vn01-sn04 |
