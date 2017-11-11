@@ -34,7 +34,7 @@ One solution that they could be getting some real value from is Dynamic Multipoi
 
 The focus of this guide is on helping you to understand and build a DMVPN-overlay between Azure Regions/customer-defined zones spread across Azure Regions.
 
-DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco customers and it's available on Cisco routing platforms. &nbsp; In this guide we will be using the Cloud Services Router 1000v (CSR 1000v) to achieve our stated aim.  The CSR 1000v router is shipped in a virtual form factor. &nbsp; The CSR 1000v can be hosted on many private and public cloud platforms including Microsoft Azure.
+DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco customers and it's available on Cisco routing platforms. &nbsp; In this guide we will be using the Cloud Services Router 1000v (CSR 1000v) to achieve our stated aim. &nbsp; The CSR 1000v router is shipped in a virtual form factor. &nbsp; The CSR 1000v can be hosted on many private and public cloud platforms including Microsoft Azure.
 
 <br>
 
@@ -47,17 +47,17 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 | **Category**                                          | **Feature(s) or Solution(s)**                                    |
 |:------------------------------------------------------|:-----------------------------------------------------------------|
 |       |       |
-| Identity                                              |       |
+| ***Identity***                                        |       |
 |                                                       | Authentication, Authorization, and Accounting (AAA) with<br><ol><li>Terminal Access Controller Access-Control System Plus (TACACS+)<li>Identity Services Engine (ISE)</ol>  |
 |    |    |
-| Routing                                              |    |
+| ***Routing***                                        |    |
 |                                                      | Virtual Routing and Forwarding (VRF) inc. VRF-Lite/Multi-VRF      |
 |                                                      | Interior Gateway Protocols (IGP) (public cloud = over tunnels) <br><ul><li>Open Shortest Path First (OSPF)<li>Enhanced Interior Gateway Routing Protocol (EIGRP)<li>Intermediate System-to-Intermediate System (IS-IS)</ul> |
 |                                                       | Exterior Gateway Protocols (EGP)<br><ul><li>Border Gateway Protocol (BGP) inc. Multiprotocol BGP</ul> |
 |                                                       | Locator/Identity Separation Protocol (LISP)                      |
 |                                                       | Overlay Transport Virtualization (OTV)                           |
 |    |    |
-| Tunneling and Virtual Private Networks                |                                                                  |
+| ***Tunneling and Virtual Private Networks***          |                                                                  |
 |                                                       | Dynamic Multipoint Virtual Private Network (DMVPN)               |
 |                                                       | FlexVPN                                                          |
 |                                                       | Easy VPN                                                         |
@@ -67,35 +67,35 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 |                                                       | Layer 2 Tunneling Protocol Version 3 (L2TPv3)                    |
 |                                                       | Ethernet Virtual Connection (EVC)                                |
 |    |    |
-| Tag/Label Switching                                   |                                                                  |
+| ***Tag/Label Switching***                             |                                                                  |
 |                                                       | Multiprotocol Label Switching (MPLS) inc.<br><ul><li>MPLS Virtual Private Networking (MPLS VPN)<li>MPLS Traffic Engineering (MPLS TE)<li>MPLS Quality of Service (MPLS QoS)<li>Ethernet over MPLS (EoMPLS)<li>Virtual Private LAN Service (VPLS)<ul> |
 |    |    |
-| Packet Inspection                                     |                                                                   |
+| ***Packet Inspection***                               |                                                                   |
 |                                                       | Network-Based Application Recognition Version 2 (NBAR2)           |
 |                                                       | Application Visibility and Control (AVC)                          |
 |    |    |
-| Packet Filtering and Context-based Firewall/Filtering |                                                                   |
+| ***Packet Filtering and Context-based Firewall/Filtering*** |                                                                   |
 |                                                       | Access Control List (ACL)                                         |
 |                                                       | Zone-based Firewall (ZBFW)                                        |
 |                                                       | TrustSec inc. <br><ul><li>Security Group Tag (SGT)<li>Security Group ACL (SGACL)<li>SGT Exchange Protocol (SXP)<ul> |
 |    |    |
-| Multicast (public cloud = tunneled)                   |                                                                   |
+| ***Multicast (public cloud = tunneled)***             |                                                                   |
 |                                                       | Internet Group Management Protocol (IGMP)                         |
 |                                                       | Protocol Independent Multicast (PIM)                              |
 |    |    |
-| Traffic Redirection                                   |                                                                   |
+| ***Traffic Redirection***                             |                                                                   |
 |                                                       | Policy Based Routing (PBR)                                        |
 |                                                       | Web Cache Communication Protocol (WCCP)                           |
 |                                                       | AppNav                                                            |
 |    |    |
-| Performance Monitoring and Control                    |                                                                   |
+| ***Performance Monitoring and Control***              |                                                                   |
 |                                                       | \[Hierarchical\] Modular Quality of Service (QoS)                 |
 |                                                       | Simple Network Management Protocol (SNMP)                         |
 |                                                       | Syslog                                                            |
 |                                                       | \[Flexible\] NetFlow                                              |
 |                                                       | Internet Protocol Service Level Agreement (IPSLA)                 |
 |    |    |
-| Other                                                 |                                                                   |
+| ***Other***                                           |                                                                   |
 |                                                       | Network Address Translation (NAT)                                 |
 |                                                       | Bidirectional Forwarding Detection (BFD)                          |
 |                                                       | Domain Name System (DNS)                                          |
@@ -139,7 +139,7 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 
 ***
 
-This document is aimed at an audience of Azure IaaS technical specialists and the Cisco elements hit a '201' level.  i.e. you will be exposed to more of the 'What?' rather than the 'How?'.
+This document is aimed at an audience of Azure IaaS technical specialists and the Cisco elements hit a '201' level. &nbsp; i.e. you will be exposed to more of the 'What?' rather than the 'How?'.
 
 <br>
 
