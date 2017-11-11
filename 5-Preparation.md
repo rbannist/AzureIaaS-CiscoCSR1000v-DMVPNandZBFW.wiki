@@ -363,8 +363,70 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 |     | South East Asia | rb-sea-aaa-prod-csrvm-rg01 | rb-sea-aaa-prod-csrvm-as01 |
 |     | East US | rb-eus-aaa-prod-csrvm-rg01 | rb-eus-aaa-prod-csrvm-as01 |
 
+Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 1000v VMs in Availability Sets as all new deployments go in new/empty RGs.  These resources are added for if you&#39;re using the GitHub repo templates or as a future-proofing exercise should Cisco add the ability to deploy to existing RGs in future releases.
+
 <br>
 
-Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 1000v VMs in Availability Sets as all new deployments go in new/empty RGs.  These resources are added for if you&#39;re using the GitHub repo templates or as a future-proofing exercise should Cisco add the ability to deploy to existing RGs in future releases.
+- **Virtual Networks.**
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-vn&lt;id&gt;
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
+| --- | --- | --- | --- |
+| AAA - Dev and QA |     |     |     |
+|     | West Europe | rb-we-aaa-dqa-csrcr-rg01 | rb-we-aaa-dqa-vn01 |
+|     | South East Asia | rb-sea-aaa-dqa-csrcr-rg01 | rb-sea-aaa-dqa-vn01 |
+|     | East US | rb-eus-aaa-dqa-csrcr-rg01 | rb-eus-aaa-dqa-vn01 |
+|     |     |     |     |
+| AAA - Prod |     |     |     |
+|     | West Europe | rb-we-aaa-prod-csrcr-rg01 | rb-we-aaa-prod-vn01 |
+|     | South East Asia | rb-sea-aaa-prod-csrcr-rg01 | rb-sea-aaa-prod-vn01 |
+|     | East US | rb-eus-aaa-prod-csrcr-rg01 | rb-eus-aaa-prod-vn01 |
+
+<br>
+
+- **Subnets*
+  - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-vn&lt;id&gt;-sn&lt;id&gt;  ** ** (If ER = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-vn&lt;id&gt;-gwsn01** )
+
+| Service/App Zone | Azure Region ('Site') | Parent RG | Parent VNET | Resource Name Examples |
+| --- | --- | --- | --- | --- |
+| AAA - Dev and QA |     |     |     |     |
+|     | West Europe | rb-we-aaa-dqa-csrcr-rg01 | rb-we-aaa-dqa-vn01 |     |
+|     |     |     |     | rb-we-aaa-dqa-vn01-sn01 |
+|     |     |     |     | rb-we-aaa-dqa-vn01-sn02 |
+|     |     |     |     | rb-we-aaa-dqa-vn01-sn03 |
+|     |     |     |     | rb-we-aaa-dqa-vn01-sn04 |
+|     |     |     |     | rb-we-aaa-dqa-vn01-gwsn01 |
+|     |     |     |     |     |
+|     | South East Asia | rb-sea-aaa-dqa-csrcr-rg01 | rb-sea-aaa-dqa-vn01 |     |
+|     |     |     |     | rb-sea-aaa-dqa-vn01-sn02 |
+|     |     |     |     | rb-sea-aaa-dqa-vn01-sn03 |
+|     |     |     |     | rb-sea-aaa-dqa-vn01-sn04 |
+|     |     |     |     | rb-sea-aaa-dqa-vn01-gwsn01 |
+|     |     |     |     |     |
+|     | East US | rb-eus-aaa-dqa-csrcr-rg01 | rb-eus-aaa-dqa-vn01 | rb-eus-aaa-dqa-vn01-sn01 |
+|     |     |     |     | rb-eus-aaa-dqa-vn01-sn02 |
+|     |     |     |     | rb-eus-aaa-dqa-vn01-sn03 |
+|     |     |     |     | rb-eus-aaa-dqa-vn01-sn04 |
+|     |     |     |     | rb-eus-aaa-dqa-vn01-gwsn01 |
+|     |     |     |     |     |
+|     |     |     |     |     |
+| AAA - Prod | West Europe |     |     |     |
+|     | West Europe | rb-we-aaa-prod-csrcr-rg01 | rb-we-aaa-prod-vn01 |     |
+|     |     |     |     | rb-we-aaa-prod-vn01-sn02 |
+|     |     |     |     | rb-we-aaa-prod-vn01-sn03 |
+|     |     |     |     | rb-we-aaa-prod-vn01-sn04 |
+|     |     |     |     | rb-we-aaa-prod-vn01-gwsn01 |
+|     |     |     |     |     |
+|     | South East Asia | rb-sea-aaa-prod-csrcr-rg01 | rb-sea-aaa-prod-vn01 |     |
+|     |     |     |     | rb-sea-aaa-prod-vn01-sn02 |
+|     |     |     |     | rb-sea-aaa-prod-vn01-sn03 |
+|     |     |     |     | rb-sea-aaa-prod-vn01-sn04 |
+|     |     |     |     | rb-sea-aaa-prod-vn01-gwsn01 |
+|     |     |     |     |     |
+|     | East US | rb-eus-aaa-prod-csrcr-rg01 | rb-eus-aaa-prod-vn01 | rb-eus-aaa-prod-vn01-sn01 |
+|     |     |     |     | rb-eus-aaa-prod-vn01-sn02 |
+|     |     |     |     | rb-eus-aaa-prod-vn01-sn03 |
+|     |     |     |     | rb-eus-aaa-prod-vn01-sn04 |
+|     |     |     |     | rb-eus-aaa-prod-vn01-gwsn01 |
 
 <br>
