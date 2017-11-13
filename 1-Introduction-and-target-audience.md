@@ -48,61 +48,60 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 |:------------------------------------------------------|:-----------------------------------------------------------------|
 |       |       |
 | ***Identity***                                        |       |
-|                                                       | [Authentication, Authorization, and Accounting (AAA)](https://www.cisco.com/c/en/us/td/docs/ios/12_2/security/configuration/guide/fsecur_c/scfaaa.html) with<br><ol><li>[Terminal Access Controller Access-Control System Plus (TACACS+)](https://www.cisco.com/c/en/us/td/docs/ios/12_2/security/configuration/guide/fsecur_c/scftplus.html)<li>[Identity Services Engine (ISE)](https://www.cisco.com/c/en_uk/products/security/identity-services-engine/index.html)</ol>  |
+|                                                       | [Authentication, Authorization, and Accounting](https://www.cisco.com/c/en/us/td/docs/ios/12_2/security/configuration/guide/fsecur_c/scfaaa.html) (AAA) with<br><ol><li>[Terminal Access Controller Access-Control System Plus](https://www.cisco.com/c/en/us/td/docs/ios/12_2/security/configuration/guide/fsecur_c/scftplus.html) (TACACS+)<li>[Identity Services Engine](https://www.cisco.com/c/en_uk/products/security/identity-services-engine/index.html) (ISE)</ol>  |
 |    |    |
 | ***Routing***                                        |    |
-|                                                      | Virtual Routing and Forwarding (VRF) inc. VRF-Lite/Multi-VRF      |
-|                                                      | Interior Gateway Protocols (IGP) (public cloud = over tunnels) <br><ul><li>Open Shortest Path First (OSPF)<li>Enhanced Interior Gateway Routing Protocol (EIGRP)<li>Intermediate System-to-Intermediate System (IS-IS)</ul> |
-|                                                       | Exterior Gateway Protocols (EGP)<br><ul><li>Border Gateway Protocol (BGP) inc. Multiprotocol BGP</ul> |
-|                                                       | Locator/Identity Separation Protocol (LISP)                      |
-|                                                       | Overlay Transport Virtualization (OTV)                           |
+|    | [Virtual Routing and Forwarding](https://en.wikipedia.org/wiki/Virtual_routing_and_forwarding) (VRF) inc. [VRF-Lite](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/12-2/25ew/configuration/guide/conf/vrf.html)/[Multi-VRF](https://www.cisco.com/c/en/us/td/docs/ios/12_2sb/12_2sba/feature/guide/vrflite.html) |
+|    | [Interior Gateway Protocols](https://en.wikipedia.org/wiki/Interior_gateway_protocol) (IGP) (public cloud = over tunnels) <br><ul><li>[Open Shortest Path First](https://en.wikipedia.org/wiki/Open_Shortest_Path_First) (OSPF)<li>[Enhanced Interior Gateway Routing Protocol](https://www.cisco.com/c/en/us/products/ios-nx-os-software/enhanced-interior-gateway-routing-protocol-eigrp/index.html) (EIGRP)<li>[Intermediate System-to-Intermediate System](https://en.wikipedia.org/wiki/IS-IS) (IS-IS)</ul> |
+|    | [Exterior Gateway Protocols](https://en.wikipedia.org/wiki/Exterior_gateway_protocol) (EGP)<br><ul><li>[Border Gateway Protocol](https://en.wikipedia.org/wiki/Border_Gateway_Protocol) (BGP) inc. [Multiprotocol BGP](https://en.wikipedia.org/wiki/Multiprotocol_BGP)</ul> |
+|    | [Locator/Identity Separation Protocol](https://en.wikipedia.org/wiki/Locator/Identifier_Separation_Protocol) (LISP) |
+|    | [Overlay Transport Virtualization](https://www.cisco.com/c/en/us/solutions/data-center-virtualization/overlay-transport-virtualization-otv/index.html) (OTV) |
 |    |    |
-| ***Tunneling and Virtual Private Networks***          |                                                                  |
-|                                                       | Dynamic Multipoint Virtual Private Network (DMVPN)               |
-|                                                       | FlexVPN                                                          |
-|                                                       | Easy VPN                                                         |
-|                                                       | Group Encrypted Transport VPN (GETVPN)                           |
-|                                                       | Virtual eXtensible Local Area Network (VXLAN)                    |
-|                                                       | \[Multipoint\] Generic Routing Encapsulation (GRE/mGRE)          |
-|                                                       | Layer 2 Tunneling Protocol Version 3 (L2TPv3)                    |
-|                                                       | Ethernet Virtual Connection (EVC)                                |
+| ***Tunneling and Virtual Private Networks*** |    |
+|    | [Dynamic Multipoint Virtual Private Network](https://www.cisco.com/c/en/us/products/security/dynamic-multipoint-vpn-dmvpn/index.html) (DMVPN) |
+|    | [FlexVPN](https://communities.cisco.com/thread/45999?start=0&tstart=0) |
+|    | [Easy VPN](https://www.cisco.com/c/en/us/products/collateral/security/ios-easy-vpn/eprod_qas0900aecd805358e0.html) |
+|    | [Group Encrypted Transport VPN](https://www.cisco.com/c/en/us/products/security/group-encrypted-transport-vpn/index.html) (GETVPN) |
+|    | [Virtual eXtensible Local Area Network](https://en.wikipedia.org/wiki/Virtual_Extensible_LAN) (VXLAN) |
+|    | \[Multipoint\] [Generic Routing Encapsulation](https://en.wikipedia.org/wiki/Generic_Routing_Encapsulation) (GRE/mGRE) |
+|    | [Layer 2 Tunneling Protocol Version 3](https://en.wikipedia.org/wiki/L2TPv3) (L2TPv3) |
+|    | [Ethernet Virtual Connection](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst6500/ios/12-2SY/configuration/guide/sy_swcg/ethernet_virtual_connection.html) (EVC) |
 |    |    |
-| ***Tag/Label Switching***                             |                                                                  |
-|                                                       | Multiprotocol Label Switching (MPLS) inc.<br><ul><li>MPLS Virtual Private Networking (MPLS VPN)<li>MPLS Traffic Engineering (MPLS TE)<li>MPLS Quality of Service (MPLS QoS)<li>Ethernet over MPLS (EoMPLS)<li>Virtual Private LAN Service (VPLS)<ul> |
+| ***Tag/Label Switching*** |    |
+|    | [Multiprotocol Label Switching](https://en.wikipedia.org/wiki/Multiprotocol_Label_Switching) (MPLS) inc.<br><ul><li>[MPLS Virtual Private Networking](https://en.wikipedia.org/wiki/MPLS_VPN) (MPLS VPN)<li>[MPLS Traffic Engineering](https://www.cisco.com/c/en/us/td/docs/ios/12_0s/feature/guide/TE_1208S.html) (MPLS TE)<li>[MPLS Quality of Service](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst6500/ios/12-2SX/configuration/guide/book/mplsqos.html) (MPLS QoS)<li>Ethernet over MPLS (EoMPLS)<li>[Virtual Private LAN Service](https://en.wikipedia.org/wiki/Virtual_Private_LAN_Service) (VPLS)<ul> |
 |    |    |
-| ***Packet Inspection***                               |                                                                   |
-|                                                       | Network-Based Application Recognition Version 2 (NBAR2)           |
-|                                                       | Application Visibility and Control (AVC)                          |
+| ***Packet Inspection*** |    |
+|    | [Network-Based Application Recognition Version 2](https://www.cisco.com/c/en/us/products/collateral/ios-nx-os-software/network-based-application-recognition-nbar/qa_c67-697963.html) (NBAR2) |
+|    | [Application Visibility and Control](https://www.cisco.com/c/en/us/products/routers/avc-control.html) (AVC) |
 |    |    |
-| ***Packet Filtering and Context-based Firewall/Filtering*** |                                                                   |
-|                                                       | Access Control List (ACL)                                         |
-|                                                       | Zone-based Firewall (ZBFW)                                        |
-|                                                       | TrustSec inc. <br><ul><li>Security Group Tag (SGT)<li>Security Group ACL (SGACL)<li>SGT Exchange Protocol (SXP)<ul> |
+| ***Packet Filtering and Context-based Firewall/Filtering*** |    |                                                       | [Access Control List](https://www.cisco.com/c/en/us/td/docs/ios/12_2/security/configuration/guide/fsecur_c/scfacls.html) (ACL) |
+|    | [Zone-based Firewall](https://www.cisco.com/c/en/us/products/collateral/security/ios-firewall/prod_qas09186a008010a40e.html) (ZBFW) |
+|    | [TrustSec](https://www.cisco.com/c/en/us/solutions/enterprise-networks/trustsec/index.html) inc. <br><ul><li>[Security Group Tag](https://www.cisco.com/c/en/us/td/docs/switches/lan/trustsec/configuration/guide/trustsec/arch_over.html#97106) (SGT)<li>[Security Group ACL](https://www.cisco.com/c/en/us/td/docs/switches/lan/trustsec/configuration/guide/trustsec/arch_over.html#52796) (SGACL)<li>[SGT Exchange Protocol](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_cts/configuration/xe-3s/sec-usr-cts-xe-3s-book/cts-sxp-ipv4.html) (SXP)<ul> |
 |    |    |
-| ***Multicast (public cloud = tunneled)***             |                                                                   |
-|                                                       | Internet Group Management Protocol (IGMP)                         |
-|                                                       | Protocol Independent Multicast (PIM)                              |
+| ***Multicast (public cloud = tunneled)*** |    |
+|    | Internet Group Management Protocol (IGMP) |
+|    | Protocol Independent Multicast (PIM) |
 |    |    |
-| ***Traffic Redirection***                             |                                                                   |
-|                                                       | Policy Based Routing (PBR)                                        |
-|                                                       | Web Cache Communication Protocol (WCCP)                           |
-|                                                       | AppNav                                                            |
+| ***Traffic Redirection*** |    |
+|    | Policy Based Routing (PBR) |
+|    | Web Cache Communication Protocol (WCCP) |
+|    | AppNav |
 |    |    |
-| ***Performance Monitoring and Control***              |                                                                   |
-|                                                       | \[Hierarchical\] Modular Quality of Service (QoS)                 |
-|                                                       | Simple Network Management Protocol (SNMP)                         |
-|                                                       | Syslog                                                            |
-|                                                       | \[Flexible\] NetFlow                                              |
-|                                                       | Internet Protocol Service Level Agreement (IPSLA)                 |
+| ***Performance Monitoring and Control*** |    |
+|    | \[Hierarchical\] Modular Quality of Service (QoS) |
+|    | Simple Network Management Protocol (SNMP) |
+|    | Syslog |
+|    | \[Flexible\] NetFlow |
+|    | Internet Protocol Service Level Agreement (IPSLA) |
 |    |    |
-| ***Other***                                           |                                                                   |
-|                                                       | Network Address Translation (NAT)                                 |
-|                                                       | Bidirectional Forwarding Detection (BFD)                          |
-|                                                       | Domain Name System (DNS)                                          |
-|                                                       | NETCONF                                                           |
-|                                                       | Embedded Event Manager (EEM)                                      |
-|                                                       | Network Function Virtualization (NFV)                             |
-|                                                       | Smart Call Home                                                   |
+| ***Other*** |    |
+|    | Network Address Translation (NAT) |
+|    | Bidirectional Forwarding Detection (BFD) |
+|    | Domain Name System (DNS) |
+|    | NETCONF |
+|    | Embedded Event Manager (EEM) |
+|    | Network Function Virtualization (NFV) |
+|    | Smart Call Home |
 
 <br>
 
