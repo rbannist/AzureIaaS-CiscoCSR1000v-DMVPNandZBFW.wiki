@@ -10,7 +10,7 @@ Take 3 sites, each with a pair of Active/Active HA routers. &nbsp; A small netwo
 
 <br>
 
-#### Full mesh:
+#### Full mesh (blue lines denote 'overlay' tunnels over the green 'underlay'):
 ![](../raw/master/Images/Diagram-Mesh-1.jpg)
 
 <br>
