@@ -59,6 +59,10 @@ DMVPN combines mGRE tunneling and IPsec encryption with Next-Hop Resolution Prot
 
 <br><br>
 
+![](../raw/master/Images/Diagram-DMVPN.gif)
+
+<br><br>
+
 ***
 
 ### **DMVPN USPs**
