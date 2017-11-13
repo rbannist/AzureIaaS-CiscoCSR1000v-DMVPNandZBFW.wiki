@@ -1,3 +1,5 @@
+<br><br><br><br>
+
 # Preparing for a deployment
 
 <br>
@@ -39,17 +41,17 @@
 
 <br><br>
 
-#### Choosing between an Azure Marketplace offer and the templates held in this repository:
+### Choosing between an Azure Marketplace offer and the templates held in this repository:
 
 
 <br><br>
 
-#### Summary (green dashed lines denote RG boundaries):
+### Summary (green dashed lines denote RG boundaries):
 ![](../raw/master/Images/Summary-ResourceGroups.jpg)
 
 <br><br>
 
-### Here is an example RG naming convention for separate Dev+QA and Prod network/VPN overlays across 3 Azure Regions for a fictional application/service called ‘AAA’:
+### Here is an example RG naming convention for separate 'Dev+QA' (Stage 1) and 'Prod' (Stage 2) network/VPN overlays across 3 Azure Regions for a fictional application/service called ‘AAA’:
 
 | Resource Type(s) in the Resource Group | Naming |
 | --- | --- |
@@ -59,6 +61,7 @@
 | Public IPs – CSR 1000v ‘Outside’ Interfaces <br> (optional) | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-pipd-rg&lt;id&gt; |
 | Connectivity Test VMs <br> (optional) | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage>-tstvm-rg&lt;id&gt; |
 | CSR 1000v associated resources - common and fixed/static | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrcr-rg&lt;id&gt; |
+|    |    |
 |    |    |
 | CSR 1000v VMs - initial and then subsequent deployments (Azure Marketplace) | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;id1&gt; <br> and <br> &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;id2&gt; |
 |    |    |
@@ -237,18 +240,19 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 | Storage Accounts - Diagnostics | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;sadiag&lt;id&gt; |
 | Public IPs - Management | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;pipm&lt;id&gt; |
 | Public IPs - CSR 1000v Outside Interfaces (data plane) | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;pipd&lt;id&gt; |
-| Connectivity Test VMs | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-tstvm&lt;id&gt; <br> (15 character limit: &lt;service&gt;&lt;regioncode&gt;tst&lt;id&gt; ) |
+| Connectivity Test VMs | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-tstvm&lt;id&gt; <br><br> (15 character limit = &lt;service&gt;&lt;regioncode&gt;tst&lt;id&gt; ) |
 | Connectivity Test VMs' NICs | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-tstvm&lt;id&gt;-nic&lt;id&gt; |
 | Availability Sets for CSR 1000v VMs | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm-as&lt;id&gt; |
 | Virtual Networks | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-vn&lt;id&gt; |
 | Subnets | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-vn&lt;id&gt;-sn&lt;id&gt; |
 | UDR Tables | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-udrvn&lt;id&gt;sn&lt;id&gt; |
 |    |    |
+|    |    |
 | CSR 1000v VMs - Azure Marketplace | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm&lt;id&gt; |
 |    |    |
 | **OR** |    |
 |    |    |
-| CSR VMs - this repo's templates | |&lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm&lt;id&gt; |
+| CSR VMs - this repo's templates | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm&lt;id&gt; |
 | CSR VMs' NICs (4 NIC SKU + this repo's templates) | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm&lt;id&gt;-nic&lt;id&gt; |
 
 <br><br>
@@ -692,7 +696,7 @@ Note.  The Marketplace templates for the CSR 1000v do not allow for putting CSR 
 
 <br><br>
 
-***The naming convention above allows for:**
+##### The naming convention above allows for:
 
 - When using the Azure Marketplace offer:
   - Deployment of new CSR VMs into new RGs.
