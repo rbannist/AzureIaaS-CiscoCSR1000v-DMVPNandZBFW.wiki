@@ -15,7 +15,7 @@ Take 3 sites, each with a pair of Active/Active HA routers. &nbsp; A small netwo
 
 <br>
 
-#### Full mesh - _Site 2 to Site 3_ traffic flow:
+#### Full mesh - _Site 2 to Site 3_ traffic flow (red line):
 ![](../raw/master/Images/Diagram-Mesh-2.jpg)
 
 <br>
