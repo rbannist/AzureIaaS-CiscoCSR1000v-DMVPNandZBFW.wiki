@@ -37,7 +37,12 @@
 </ul>
 </ol>
 
-<br>
+<br><br>
+
+#### Choosing between an Azure Marketplace offer and the templates held in this repository:
+
+
+<br><br>
 
 #### Summary (green dashed lines denote RG boundaries):
 ![](../raw/master/Images/Summary-ResourceGroups.jpg)
@@ -63,7 +68,7 @@
 
 <br>
 
-### A detailed overview (click here to bypass):
+### A detailed overview of Resource Group names ([click here to bypass](#individual-resource-naming-summary-for-the-same-example-as-above)):
 
 - **Storage Accounts - Disks.**
   - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdisk-rg&lt;id&gt;
@@ -224,9 +229,31 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 
 <br><br>
 
-### Individual Resource naming examples for the same topology as above:
+### Individual Resource naming summary for the same example as above:
 
-<br>
+| Resource Type | Naming |
+| --- | --- |
+| Storage Accounts - Disks | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;sadisk&lt;id&gt; |
+| Storage Accounts - Diagnostics | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;sadiag&lt;id&gt; |
+| Public IPs - Management | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;pipm&lt;id&gt; |
+| Public IPs - CSR 1000v Outside Interfaces (data plane) | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;pipd&lt;id&gt; |
+| Connectivity Test VMs | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-tstvm&lt;id&gt; <br> (15 character limit: &lt;service&gt;&lt;regioncode&gt;tst&lt;id&gt; ) |
+| Connectivity Test VMs' NICs | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-tstvm&lt;id&gt;-nic&lt;id&gt; |
+| Availability Sets for CSR 1000v VMs | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm-as&lt;id&gt; |
+| Virtual Networks | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-vn&lt;id&gt; |
+| Subnets | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-vn&lt;id&gt;-sn&lt;id&gt; |
+| UDR Tables | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-udrvn&lt;id&gt;sn&lt;id&gt; |
+|    |    |
+| CSR 1000v VMs - Azure Marketplace | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm&lt;id&gt; |
+|    |    |
+| **OR** |    |
+|    |    |
+| CSR VMs - this repo's templates | |&lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm&lt;id&gt; |
+| CSR VMs' NICs (4 NIC SKU + this repo's templates) | &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-csrvm&lt;id&gt;-nic&lt;id&gt; |
+
+<br><br>
+
+### A detailed overview of resource names ([click here to bypass](#the-naming-convention-above-allows-for))
 
 - **Storage Accounts – Disks.**
   - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;&lt;stage&gt;sadisk&lt;id&gt;
@@ -296,7 +323,7 @@ Note. &nbsp; At this time, the Marketplace template for the CSR 1000v does not a
 
 <br>
 
-- **Public IPs - CSR 1000v Outside Interfaces (Data plane).**
+- **Public IPs - CSR 1000v Outside Interfaces (data plane).**
   - Naming Standard = &lt;orgprefix&gt;&lt;regioncode&gt;&lt;service&gt;-&lt;stage&gt;-pipd&lt;id&gt;
 
 | Service/App Zone | Azure Region ('Site') | Parent RG | Resource Name Examples |
