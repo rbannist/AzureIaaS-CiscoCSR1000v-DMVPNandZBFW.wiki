@@ -55,7 +55,7 @@
 | Connectivity Test VMs <br> (optional) | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage>-tstvm-rg&lt;id&gt; |
 | CSR 1000v associated resources - common and fixed/static | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrcr-rg&lt;id&gt; |
 |    |    |
-| CSR 1000v VMs - initial and then subsequent deployments (Azure Marketplace) | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;id2&gt; and &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;id2&gt; |
+| CSR 1000v VMs - initial and then subsequent deployments (Azure Marketplace) | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;id1&gt; <br> and <br> &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;id2&gt; |
 |    |    |
 | **OR** |    |
 |    |    |
