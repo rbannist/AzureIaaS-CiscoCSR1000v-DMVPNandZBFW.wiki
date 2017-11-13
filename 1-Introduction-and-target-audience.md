@@ -40,7 +40,7 @@ DMVPN is an IPSec-underpinned VPN solution that is adopted by many Cisco custome
 
 ***
 
-#### **When extending service deployment across a hybrid, multi-cloud setting, Cisco's cloud-agnostic features and solutions delivered on the CSR 1000v running the IOS-XE operating system include:**
+#### **When extending service deployment across a hybrid, multi-cloud setting, Cisco's cloud-agnostic features and solutions delivered on the CSR 1000v running the IOS-XE operating system include (see hyperlinks for 'what is?'):**
 
 <br>
 
