@@ -46,8 +46,8 @@
 
 ### Here is an example RG naming convention for separate Dev+QA and Prod network/VPN overlays across 3 Azure Regions for a fictional application/service called ‘AAA’:
 
-| --- | --- |
 | Resource Type(s) in the Resource Group | Naming |
+| --- | --- |
 | Storage Accounts - Disks | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdisk-rg&lt;id&gt;  |
 | Storage Accounts - Diagnostics | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdiag-rg&lt;id&gt; |
 | Public IPs – CSR 1000v Management | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-pipm-rg&lt;id&gt; |
