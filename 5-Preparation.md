@@ -44,9 +44,25 @@
 
 <br><br>
 
-### Here is an example RG naming scheme for separate Dev+QA and Prod network/VPN overlays across 3 Azure Regions for a fictional application/service called ‘AAA’:
+### Here is an example RG naming convention for separate Dev+QA and Prod network/VPN overlays across 3 Azure Regions for a fictional application/service called ‘AAA’:
+
+| --- | --- |
+| Resource Type(s) in the Resource Group | Naming |
+| Storage Accounts - Disks | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdisk-rg&lt;id&gt;  |
+| Storage Accounts - Diagnostics | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdiag-rg&lt;id&gt; |
+| Public IPs – CSR 1000v Management | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-pipm-rg&lt;id&gt; |
+| Public IPs – CSR 1000v ‘Outside’ Interfaces <br> (optional) | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-pipd-rg&lt;id&gt; |
+| Connectivity Test VMs <br> (optional) | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage>-tstvm-rg&lt;id&gt; |
+| CSR 1000v associated resources - common and fixed/static | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrcr-rg&lt;id&gt; |
+| CSR 1000v VMs - initial and then subsequent deployments (Azure Marketplace) | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;id&gt; |
+
+**OR**
+
+| CSR 1000v VMs - templates in this repo | &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-csrvm-rg&lt;id&gt; |
 
 <br>
+
+### A detailed overview (click here to bypass):
 
 - **Storage Accounts - Disks.**
   - Naming Standard = &lt;orgprefix&gt;-&lt;regioncode&gt;-&lt;service&gt;-&lt;stage&gt;-sdisk-rg&lt;id&gt;
